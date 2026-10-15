@@ -1,0 +1,127 @@
+LICENCIA PROPIETARIA DE CONTINUIDAD CONDICIONAL (CCCPL)
+Versión 1.0
+
+Copyright (c) 2026 3plz. Todos los derechos reservados.
+
+===============================================================================
+AVISO IMPORTANTE:
+Este Software es propietario y está protegido por las leyes de derechos de
+autor y propiedad intelectual. Al descargar, instalar o utilizar el Software,
+Usted acepta quedar vinculado por los términos de esta Licencia Propietaria de
+Continuidad Condicional ("Licencia").
+===============================================================================
+
+1. DEFINICIONES
+
+"Licenciante" significa 3plz.
+"Software" significa el programa informático proporcionado por el Licenciante
+en formato binario o ejecutable, incluyendo cualquier archivo adjunto,
+documentación y datos.
+"Licenciatario" (o "Usted") significa cualquier persona física o jurídica que
+utilice el Software bajo esta Licencia.
+"Mecanismos de Personalización Autorizados" significa las interfaces de
+plugins oficiales, API de scripting, archivos de configuración y herramientas
+de modificación (modding) proporcionadas expresa e intencionadamente por el
+Licenciante dentro o junto al Software.
+"Evento Desencadenante de Caducidad" significa el acaecimiento de cualquiera de
+las condiciones especificadas en la Sección 3 de esta Licencia.
+"Período Activo" significa el período anterior al acaecimiento de un Evento
+Desencadenante de Caducidad.
+"Fase de Continuidad" significa el período posterior al acaecimiento de un
+Evento Desencadenante de Caducidad.
+
+
+2. TÉRMINOS DURANTE EL PERÍODO ACTIVO
+
+Durante el Período Activo, el Software se licencia bajo los siguientes términos:
+
+2.1. Usos Permitidos:
+(a) Puede instalar y ejecutar el Software en su formato binario original.
+(b) Puede inspeccionar, auditar, monitorizar y estudiar la ejecución,
+    comportamiento y comunicaciones de red del Software mediante análisis
+    dinámico y pruebas de caja negra (black-box), siempre que dicha actividad
+    no infrinja la Sección 2.2.
+(c) Puede modificar configuraciones, ampliar o personalizar el Software
+    únicamente a través de los Mecanismos de Personalización Autorizados.
+
+2.2. Restricciones:
+(a) Prohibición de Ingeniería Inversa: NO descompilará, desensamblará,
+    descifrará ni aplicará ingeniería inversa al Software, ni intentará de
+    ningún modo derivar el código fuente legible por humanos, algoritmos
+    internos o estructuras de datos propietarias.
+(b) Prohibición de Modificaciones No Autorizadas: NO aplicará parches (patch),
+    inyecciones de código, alteraciones ni creará obras derivadas de los
+    archivos binarios o componentes esenciales del Software por ningún medio
+    ajeno a los Mecanismos de Personalización Autorizados.
+(c) Prohibición de Redistribución: NO distribuirá, redistribuirá,
+    sublicenciará, alquilará, arrendará, venderá ni alojará públicamente en
+    espejos (mirrors) el Software o sus binarios a terceros sin el
+    consentimiento previo y por escrito del Licenciante.
+
+
+3. EVENTO DESENCADENANTE DE CADUCIDAD (ABANDONO E INACTIVIDAD)
+
+El Software pasará automáticamente del Período Activo a la Fase de Continuidad
+al producirse cualquiera de los siguientes eventos:
+
+(a) Declaración Expresa de Cese: El Licenciante declara, anuncia o marca
+    públicamente el Software como abandonado, descatalogado, obsoleto
+    (deprecated), fin de vida útil (EOL), o archiva (archived) su repositorio
+    público principal o canal oficial de distribución; O
+(b) Inactividad Prolongada: Transcurre un período de doce (12) meses
+    calendario consecutivos durante el cual el Licenciante no publica
+    actualizaciones oficiales, parches de seguridad, correcciones de errores
+    ni nuevas compilaciones binarias, y no realiza ninguna actividad pública
+    verificable de desarrollo o mantenimiento del Software.
+
+
+4. FASE DE CONTINUIDAD (ACCESO ABIERTO Y LIBERTAD DE FORK)
+
+Inmediatamente tras el acaecimiento de un Evento Desencadenante de Caducidad:
+
+4.1. Levantamiento Universal de Restricciones:
+Todas las prohibiciones establecidas en la Sección 2.2 de esta Licencia quedan
+permanente e irrevocablemente anuladas y sin efecto. A cualquier persona o
+entidad que posea u obtenga una copia del Software se le concede una licencia
+perpetua, mundial, gratuita y no exclusiva para:
+(a) Aplicar ingeniería inversa, descompilar, desensamblar y analizar el código
+    binario;
+(b) Modificar, adaptar, corregir errores y crear obras derivadas del Software;
+(c) Distribuir, compartir y redistribuir el binario original, binarios
+    modificados y recursos asociados sin requerir el consentimiento del
+    Licenciante.
+
+4.2. Obligación Obligatoria de Liberación del Código Fuente:
+El Licenciante queda contractual y éticamente obligado a poner a disposición
+pública el código fuente completo y legible por humanos del Software (por
+ejemplo, en un repositorio público o archivo de código) bajo una licencia de
+código abierto (como MIT, Apache 2.0 o GPLv3) en un plazo de treinta (30)
+días calendario posteriores al Evento Desencadenante de Caducidad.
+
+4.3. Derecho Subsidiario de Reconstrucción del Código Fuente:
+Si el Licenciante no publica o no puede publicar el código fuente conforme a la
+Sección 4.2, todos los usuarios y desarrolladores gozarán del derecho expreso
+a reconstruir el código fuente a partir de los binarios mediante ingeniería
+inversa, y a publicar, distribuir y licenciar dicho código reconstruido bajo la
+Licencia MIT o cualquier otra licencia de código abierto.
+
+
+5. PROPIEDAD INTELECTUAL
+
+Durante el Período Activo, el Software se licencia, no se vende. El Licenciante
+conserva todos los derechos de propiedad, títulos e intereses de propiedad
+intelectual relativos al Software.
+
+
+6. EXCLUSIÓN DE GARANTÍAS Y LIMITACIÓN DE RESPONSABILIDAD
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL" ("AS IS") Y "SEGÚN DISPONIBILIDAD", SIN
+GARANTÍA DE NINGÚN TIPO. EN NINGÚN CASO EL LICENCIANTE SERÁ RESPONSABLE DE
+RECLAMACIONES, DAÑOS, PÉRDIDA DE DATOS O BENEFICIOS DERIVADOS DEL USO DEL
+SOFTWARE.
+
+
+7. LEY APLICABLE
+
+Esta Licencia se regirá e interpretará de acuerdo con las leyes de
+[JURISDICCIÓN / PAÍS], sin efecto a sus principios de conflicto de leyes.

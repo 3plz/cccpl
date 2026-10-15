@@ -1,0 +1,116 @@
+BEDINGTE KONTINUITÄTS-PROPRIETÄRE SOFTWARE-LIZENZ (CCCPL)
+Version 1.0
+
+Copyright (c) 2026 3plz. Alle Rechte vorbehalten.
+
+===============================================================================
+WICHTIGER HINWEIS:
+Diese Software ist proprietär und durch Urheberrechts- und Immaterialgütergesetze
+geschützt. Durch das Herunterladen, Installieren oder Verwenden der Software
+erklären Sie sich mit den Bedingungen dieser Bedingten Kontinuitäts-
+Proprietären Software-Lizenz („Lizenz“) einverstanden.
+===============================================================================
+
+1. DEFINITIONEN
+
+„Lizenzgeber“ bezeichnet 3plz.
+„Software“ bezeichnet das vom Lizenzgeber in binärer oder ausführbarer Form
+bereitgestellte Computerprogramm einschließlich aller zugehörigen Dateien,
+Dokumentationen und Daten.
+„Lizenznehmer“ (oder „Sie“) bezeichnet jede natürliche oder juristische Person,
+die die Software unter dieser Lizenz nutzt.
+„Autorisierte Anpassungsmechanismen“ bezeichnet offizielle Plugin-Schnittstellen,
+Skript-APIs, Konfigurationsdateien und Modding-Tools, die vom Lizenzgeber
+innerhalb oder zusammen mit der Software bereitgestellt werden.
+„Sunset-Auslöseereignis“ bezeichnet das Eintreten einer der in Abschnitt 3
+dieser Lizenz genannten Bedingungen.
+„Aktive Periode“ bezeichnet den Zeitraum vor dem Eintreten eines Sunset-
+Auslöseereignisses.
+„Kontinuitätsphase“ bezeichnet den Zeitraum nach dem Eintreten eines Sunset-
+Auslöseereignisses.
+
+
+2. BEDINGUNGEN WÄHREND DER AKTIVEN PERIODE
+
+Während der Aktiven Periode wird die Software unter folgenden Bedingungen
+lizenziert:
+
+2.1. Gestattete Nutzung:
+(a) Sie dürfen die Software in ihrem ursprünglichen Binärformat installieren
+    und ausführen.
+(b) Sie dürfen die Ausführung, das Verhalten und die Netzwerkkommunikation der
+    Software durch dynamische Analysen und Black-Box-Tests untersuchen und
+    überwachen, sofern dies nicht gegen Abschnitt 2.2 verstößt.
+(c) Sie dürfen Konfigurationen anpassen, die Software erweitern oder
+    modifizieren, jedoch ausschließlich über Autorisierte Anpassungsmechanismen.
+
+2.2. Einschränkungen:
+(a) Verbot von Reverse Engineering: Sie dürfen die Software NICHT
+    dekompilieren, disassemblieren, entschlüsseln, zurückentwickeln (Reverse
+    Engineering) oder versuchen, den Quellcode oder interne Algorithmen
+    abzuleiten.
+(b) Verbot unbefugter Modifikationen: Sie dürfen die Binärdateien der Software
+    NICHT patchen, Code injizieren (Hooking/Injection) oder modifizieren, es
+    sei denn über Autorisierte Anpassungsmechanismen.
+(c) Verbot der Weiterverbreitung: Sie dürfen die Software oder deren
+    Binärdateien NICHT ohne vorherige schriftliche Zustimmung des Lizenzgebers
+    an Dritte weitergeben, weiterverbreiten, unterlizenzieren, vermieten oder
+    öffentlich spiegeln.
+
+
+3. SUNSET-AUSLÖSEEREIGNIS (EINSTELLUNG UND INAKTIVITÄT)
+
+Die Software geht automatisch von der Aktiven Periode in die Kontinuitätsphase
+über, sobald eines der folgenden Ereignisse eintritt:
+
+(a) Ausdrückliche Einstellungserklärung: Der Lizenzgeber erklärt oder markiert
+    die Software öffentlich als eingestellt, veraltet (deprecated), End-of-Life
+    (EOL) oder archiviert das offizielle Repository/den Distributionskanal; ODER
+(b) Längere Inaktivität: Ein Zeitraum von zwölf (12) aufeinanderfolgenden
+    Kalendermonaten vergeht, in dem der Lizenzgeber keine offiziellen Updates,
+    Sicherheitspatches oder neuen Binärversionen veröffentlicht und keine
+    nachweisbare öffentliche Pflege der Software betreibt.
+
+
+4. KONTINUITÄTSPHASE (OFFENER ZUGANG & FORK-FREIHEIT)
+
+Unmittelbar mit dem Eintreten eines Sunset-Auslöseereignisses:
+
+4.1. Universelle Aufhebung der Beschränkungen:
+Alle Verbote gemäß Abschnitt 2.2 dieser Lizenz treten dauerhaft und
+unwiderruflich außer Kraft. Jeder Person oder Organisation wird eine unbefristete,
+weltweite, gebührenfreie und nicht-exklusive Lizenz gewährt für:
+(a) Reverse Engineering, Dekompilierung, Disassemblierung und Binäranalyse;
+(b) Modifikation, Fehlerbehebung und Erstellung abgeleiteter Werke;
+(c) Freie Weitergabe und Verbreitung der originalen sowie modifizierten
+    Binärdateien ohne Zustimmung des Lizenzgebers.
+
+4.2. Verpflichtung zur Quellcode-Veröffentlichung:
+Der Lizenzgeber ist vertraglich und ethisch verpflichtet, den vollständigen,
+vom Menschen lesbaren Quellcode der Software innerhalb von dreißig (30)
+Kalendertagen nach dem Auslöseereignis unter einer Open-Source-Lizenz (wie MIT,
+Apache 2.0 oder GPLv3) öffentlich zugänglich zu machen.
+
+4.3. Auffangrecht zur Quellcode-Rekonstruktion:
+Kommt der Lizenzgeber Abschnitt 4.2 nicht nach, haben alle Nutzer und
+Entwickler das ausdrückliche Recht, den Quellcode durch Reverse Engineering aus
+den Binärdateien zu rekonstruieren und unter der MIT-Lizenz oder einer anderen
+Open-Source-Lizenz zu veröffentlichen.
+
+
+5. GEISTIGES EIGENTUM
+
+Während der Aktiven Periode wird die Software lizenziert, nicht verkauft. Der
+Lizenzgeber behält alle Rechte am geistigen Eigentum der Software.
+
+
+6. GEWÄHRLEISTUNGSAUSSCHLUSS UND HAFTUNGSBESCHRÄNKUNG
+
+DIE SOFTWARE WIRD „WIE BESEHEN“ („AS IS“) OHNE JEGLICHE GEWÄHRLEISTUNG
+BEREITGESTELLT. DER LIZENZGEBER HAFTET IN KEINEM FALL FÜR SCHÄDEN ODER
+DATENVERLUSTE.
+
+
+7. ANWENDBARES RECHT
+
+Diese Lizenz unterliegt den Gesetzen von [GERICHTSSTAND / LAND].

@@ -1,0 +1,126 @@
+LICENCE PROPRIÉTAIRE DE CONTINUITÉ CONDITIONNELLE (CCCPL)
+Version 1.0
+
+Copyright (c) 2026 3plz. Tous droits réservés.
+
+===============================================================================
+AVIS IMPORTANT :
+Ce Logiciel est propriétaire et protégé par les lois sur le droit d'auteur et
+la propriété intellectuelle. En téléchargeant, installant ou utilisant ce
+Logiciel, Vous acceptez d'être lié par les termes de cette Licence Propriétaire
+de Continuité Conditionnelle (« Licence »).
+===============================================================================
+
+1. DÉFINITIONS
+
+« Concédant » désigne 3plz.
+« Logiciel » désigne le programme informatique fourni par le Concédant sous
+forme binaire ou exécutable, y compris tous les fichiers, documentations et
+données associés.
+« Licencié » (ou « Vous ») désigne toute personne physique ou morale utilisant
+le Logiciel sous cette Licence.
+« Mécanismes de Personnalisation Autorisés » désigne les interfaces de plugins
+officielles, les API de script, les fichiers de configuration et les outils de
+modding explicitement et intentionnellement fournis par le Concédant au sein du
+Logiciel.
+« Événement Déclencheur de Fin de Cycle » désigne la survenance de l'une des
+conditions spécifiées à l'Article 3 de la présente Licence.
+« Période Active » désigne la période précédant la survenance d'un Événement
+Déclencheur de Fin de Cycle.
+« Phase de Continuité » désigne la période suivant la survenance d'un Événement
+Déclencheur de Fin de Cycle.
+
+
+2. CONDITIONS PENDANT LA PÉRIODE ACTIVE
+
+Pendant la Période Active, le Logiciel est concédé sous les conditions
+suivantes :
+
+2.1. Utilisations Autorisées :
+(a) Vous pouvez installer et exécuter le Logiciel dans son format binaire
+    d'origine.
+(b) Vous pouvez inspecter, auditer, surveiller et étudier l'exécution, le
+    comportement et les communications réseau du Logiciel par des méthodes
+    d'analyse dynamique et de tests en boîte noire (black-box), à condition que
+    ces activités n'enfreignent pas l'Article 2.2.
+(c) Vous pouvez modifier les configurations, étendre ou personnaliser le
+    Logiciel uniquement via les Mécanismes de Personnalisation Autorisés.
+
+2.2. Restrictions :
+(a) Interdiction de Rétro-ingénierie : Vous ne devez PAS décompiler, désassembler,
+    déchiffrer, effectuer d'ingénierie inverse ou tenter de dériver le code
+    source lisible par l'homme, les algorithmes internes ou les structures de
+    données propriétaires du Logiciel.
+(b) Interdiction de Modification Non Autorisée : Vous ne devez PAS corriger
+    (patch), injecter du code, altérer ou créer des œuvres dérivées des
+    fichiers binaires ou des composants essentiels du Logiciel par d'autres
+    moyens que les Mécanismes de Personnalisation Autorisés.
+(c) Interdiction de Redistribution : Vous ne devez PAS distribuer, redistribuer,
+    sous-licencier, louer, vendre ou héberger publiquement des miroirs du
+    Logiciel ou de ses binaires à des tiers sans le consentement préalable
+    écrit du Concédant.
+
+
+3. ÉVÉNEMENT DÉCLENCHEUR DE FIN DE CYCLE (ABANDON ET INACTIVITÉ)
+
+Le Logiciel passe automatiquement de la Période Active à la Phase de Continuité
+dès la survenance de l'un des événements suivants :
+
+(a) Déclaration Explicite d'Arrêt : Le Concédant déclare, annonce ou marque
+    publiquement le Logiciel comme abandonné, obsolète (deprecated), en fin de
+    vie (EOL), ou archive (archived) son dépôt public principal ou son canal
+    officiel de distribution ; OU
+(b) Inactivité Prolongée : Une période de douze (12) mois civils consécutifs
+    s'écoule sans que le Concédant ne publie de mise à jour officielle, de
+    correctif de sécurité ou de nouvelle version binaire, et sans aucune
+    activité publique vérifiable de développement ou de maintenance du
+    Logiciel.
+
+
+4. PHASE DE CONTINUITÉ (ACCÈS OUVERT ET LIBERTÉ DE FORK)
+
+Dès la survenance d'un Événement Déclencheur de Fin de Cycle :
+
+4.1. Levée Universelle des Restrictions :
+Toutes les interdictions stipulées à l'Article 2.2 de la présente Licence sont
+définitivement et irrévocablement annulées. Toute personne ou entité détenant
+ou obtenant une copie du Logiciel bénéficie d'une licence perpétuelle,
+mondiale, gratuite et non exclusive pour :
+(a) Effectuer de la rétro-ingénierie, décompiler, désassembler et analyser le
+    code binaire ;
+(b) Modifier, adapter, corriger les bogues et créer des œuvres dérivées du
+    Logiciel ;
+(c) Distribuer, partager et redistribuer le binaire original, les binaires
+    modifiés et les ressources associées sans l'autorisation du Concédant.
+
+4.2. Obligation de Libération du Code Source :
+Le Concédant est contractuellement et éthiquement tenu de rendre le code source
+complet et lisible par l'homme publiquement accessible sous une licence Open
+Source (telle que MIT, Apache 2.0 ou GPLv3) dans un délai de trente (30) jours
+civils suivant l'Événement Déclencheur.
+
+4.3. Droit Subsidiaire de Reconstruction du Code Source :
+Si le Concédant ne publie pas le code source conformément à l'Article 4.2, tous
+les utilisateurs et développeurs disposent du droit explicite de reconstruire le
+code source à partir des binaires par rétro-ingénierie, et de publier, distribuer
+et concéder sous licence MIT ou toute autre licence Open Source le code ainsi
+reconstruit.
+
+
+5. PROPRIÉTÉ INTELLECTUELLE
+
+Pendant la Période Active, le Logiciel est concédé sous licence et non vendu. Le
+Concédant conserve tous les droits de propriété intellectuelle sur le Logiciel.
+
+
+6. EXCLUSION DE GARANTIES ET LIMITATION DE RESPONSABILITÉ
+
+LE LOGICIEL EST FOURNI « EN L'ÉTAT » (« AS IS ») ET « SELON DISPONIBILITÉ », SANS
+GARANTIE D'AUCUNE SORTE. EN AUCUN CAS LE CONCÉDANT NE SERA TENU RESPONSABLE DES
+DOMMAGES OU PERTES RÉSULTANT DE L'UTILISATION DU LOGICIEL.
+
+
+7. LOI APPLICABLE
+
+Cette Licence est régie et interprétée conformément aux lois de
+[JURIDICTION / PAYS].

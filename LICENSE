@@ -1,0 +1,119 @@
+CONDITIONAL CONTINUITY CLOSED PROPRIETARY LICENSE (CCCPL)
+Version 1.0
+
+Copyright (c) 2026 3plz. All rights reserved.
+
+===============================================================================
+IMPORTANT NOTICE:
+This Software is proprietary and protected by copyright and intellectual
+property laws. By downloading, installing, or using the Software, You agree to
+the terms of this Conditional Continuity Closed Proprietary License ("License").
+===============================================================================
+
+1. DEFINITIONS
+
+"Licensor" means 3plz.
+"Software" means the computer program provided by Licensor in binary or
+executable format, including any accompanying files, documentation, and data.
+"Licensee" (or "You") means any individual or legal entity utilizing the
+Software under this License.
+"Authorized Customization Mechanisms" means official plugin interfaces, scripting
+APIs, configuration files, and modding tools intentionally and explicitly
+provided by Licensor within or alongside the Software.
+"Sunset Trigger Event" means the occurrence of any condition specified in
+Section 3 of this License.
+"Active Period" means the period prior to the occurrence of a Sunset Trigger
+Event.
+"Continuity Phase" means the period following the occurrence of a Sunset
+Trigger Event.
+
+
+2. TERMS DURING THE ACTIVE PERIOD
+
+During the Active Period, the Software is licensed under the following terms:
+
+2.1. Permitted Uses:
+(a) You may install and execute the Software in its original binary format.
+(b) You may inspect, audit, monitor, and study the execution, behavior, and
+    external communications of the Software through dynamic analysis and
+    black-box testing methods, provided such activity does not breach Section 2.3.
+(c) You may modify configurations, extend, or customize the Software solely
+    through Authorized Customization Mechanisms.
+
+2.2. Restrictions:
+(a) No Reverse Engineering: You shall NOT decompile, disassemble, decrypt,
+    reverse engineer, or attempt to derive the human-readable source code,
+    internal algorithms, or proprietary data structures of the Software.
+(b) No Unauthorized Modification: You shall NOT patch, hook, inject code into,
+    alter, or create derivative works of the binary files or core components
+    of the Software through any means other than Authorized Customization
+    Mechanisms.
+(c) No Redistribution: You shall NOT distribute, redistribute, sublicense,
+    rent, lease, vend, or publicly mirror the Software or its binaries to any
+    third party without prior written consent from the Licensor.
+
+
+3. SUNSET TRIGGER EVENT (ABANDONMENT & INACTIVITY)
+
+The Software shall automatically transition from the Active Period to the
+Continuity Phase upon the occurrence of either of the following events:
+
+(a) Explicit Discontinuation: The Licensor publicly marks, declares, or
+    announces the Software as abandoned, discontinued, deprecated, end-of-life
+    (EOL), or archives its primary public repository or official distribution
+    channel; OR
+(b) Prolonged Inactivity: A period of twelve (12) consecutive calendar months
+    elapses during which the Licensor releases no official updates, security
+    patches, bug fixes, or new binary builds, and provides no verifiable public
+    development or maintenance activity for the Software.
+
+
+4. CONTINUITY PHASE (OPEN ACCESS & FREEDOM TO FORK)
+
+Immediately upon the occurrence of a Sunset Trigger Event:
+
+4.1. Universal Lifting of Restrictions:
+All prohibitions specified in Section 2.2 of this License are permanently and
+irrevocably waived and voided. Any person or entity holding or obtaining a copy
+of the Software is granted a perpetual, worldwide, royalty-free, non-exclusive
+license to:
+(a) Reverse engineer, decompile, disassemble, and analyze the binary code;
+(b) Modify, adapt, patch, repair, and create derivative works of the Software;
+(c) Distribute, share, and redistribute the original binary, modified binaries,
+    and associated assets without requiring consent from the Licensor.
+
+4.2. Mandatory Source Code Release Obligation:
+The Licensor is contractually and ethically obligated to make the complete,
+human-readable source code of the Software publicly accessible (e.g., on a public
+code repository or archive) under an Open Source license (such as MIT, Apache 2.0,
+or GPLv2) within thirty (30) calendar days following the Sunset Trigger Event.
+
+4.3. Fallback Source Reconstruction Right:
+If the Licensor fails or is unable to publish the source code pursuant to
+Section 4.2, all users and developers are granted the express right to
+reconstruct source code from the binaries via reverse engineering, and to
+publicly publish, distribute, and license such reconstructed source code under
+the MIT License or any other open-source license.
+
+
+5. INTELLECTUAL PROPERTY
+
+During the Active Period, the Software is licensed, not sold. Licensor retains
+all ownership, title, and intellectual property rights in and to the Software,
+subject only to the rights granted herein.
+
+
+6. DISCLAIMER OF WARRANTIES
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, LOSS OF DATA,
+LOSS OF PROFITS, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+7. GOVERNING LAW
+
+This License shall be governed by and construed in accordance with the laws of
+[JURISDICTION / COUNTRY], without giving effect to any choice of law rules.
