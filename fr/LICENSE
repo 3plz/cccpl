@@ -1,126 +1,282 @@
-LICENCE PROPRIÉTAIRE DE CONTINUITÉ CONDITIONNELLE (CCCPL)
-Version 1.0
+CONDITIONAL CONTINUITY CLOSED PROPRIETARY LICENSE (CCCPL)
+Version 2.0 — Traduction française
 
-Copyright (c) 2026 3plz. Tous droits réservés.
+Texte de la licence © 2026 3plz. Chacun peut reproduire et diffuser ce texte
+sans modification pour placer tout produit sous licence et créer et diffuser
+des traductions clairement signalées. L’original anglais fait foi sous
+réserve du droit impératif. Cette autorisation concerne uniquement le
+document. Sa rédaction ne fait pas de 3plz une partie au contrat.
 
-===============================================================================
-AVIS IMPORTANT :
-Ce Logiciel est propriétaire et protégé par les lois sur le droit d'auteur et
-la propriété intellectuelle. En téléchargeant, installant ou utilisant ce
-Logiciel, Vous acceptez d'être lié par les termes de cette Licence Propriétaire
-de Continuité Conditionnelle (« Licence »).
-===============================================================================
+1. Application
 
-1. DÉFINITIONS
+1.1. Le Concédant est la personne ou entité proposant une version sous CCCPL
+2.0 et habilitée à accorder ces droits. Vous (Licencié) êtes la personne qui
+accepte ou l’entité pour laquelle un représentant habilité accepte.
 
-« Concédant » désigne 3plz.
-« Logiciel » désigne le programme informatique fourni par le Concédant sous
-forme binaire ou exécutable, y compris tous les fichiers, documentations et
-données associés.
-« Licencié » (ou « Vous ») désigne toute personne physique ou morale utilisant
-le Logiciel sous cette Licence.
-« Mécanismes de Personnalisation Autorisés » désigne les interfaces de plugins
-officielles, les API de script, les fichiers de configuration et les outils de
-modding explicitement et intentionnellement fournis par le Concédant au sein du
-Logiciel.
-« Événement Déclencheur de Fin de Cycle » désigne la survenance de l'une des
-conditions spécifiées à l'Article 3 de la présente Licence.
-« Période Active » désigne la période précédant la survenance d'un Événement
-Déclencheur de Fin de Cycle.
-« Phase de Continuité » désigne la période suivant la survenance d'un Événement
-Déclencheur de Fin de Cycle.
+1.2. Pour chaque version, le Concédant fournit ce texte et un avis sur
+support durable indiquant son identité, ses coordonnées, le produit, la
+compilation, sa date de diffusion, celle de la première version couverte,
+les mentions de droit d’auteur, le canal public officiel, le lieu de
+publication des sources, les conditions d’accès et les exclusions. Seuls les
+choix expressément prévus sont permis. Les omissions ne retardent pas la
+transition et ne réduisent pas les droits sur une version identifiable
+expressément proposée sous CCCPL 2.0.
+Le Concédant doit signer et dater l’avis et joindre le texte MIT avec les
+mentions de droit d’auteur applicables en indiquant clairement qu’il ne
+s’applique qu’à compter de la transition.
 
+1.3. En proposant la version, le Concédant accorde les droits et assume les
+obligations ci-dessous. Après possibilité raisonnable de lire et conserver
+les deux documents, Vous acceptez expressément ou en installant ou exécutant
+sciemment la version à ces conditions. La simple réception ne suffit pas.
+Sans acceptation, seuls les droits indépendants s’appliquent, dont la
+section 5 dès sa prise d’effet.
 
-2. CONDITIONS PENDANT LA PÉRIODE ACTIVE
+2. Périmètre et titularité
 
-Pendant la Période Active, le Logiciel est concédé sous les conditions
-suivantes :
+2.1. Le Logiciel comprend la version exécutable désignée, ses sources, sa
+documentation (dont 6.4), ses ressources et fichiers auxiliaires dans la
+limite des droits que le Concédant peut accorder. Les composants sous
+licence distincte conservent leurs conditions. Le Concédant doit les
+identifier et préciser leurs conditions avant diffusion, respecter dès le
+départ les obligations de fourniture des sources et obtenir des
+contributeurs les droits suffisants pour exécuter la licence. Le Concédant
+ne peut exclure son propre code essentiel par changement d’étiquette ni
+imposer de conditions distinctes privant les sections 4–6 d’effet.
 
-2.1. Utilisations Autorisées :
-(a) Vous pouvez installer et exécuter le Logiciel dans son format binaire
-    d'origine.
-(b) Vous pouvez inspecter, auditer, surveiller et étudier l'exécution, le
-    comportement et les communications réseau du Logiciel par des méthodes
-    d'analyse dynamique et de tests en boîte noire (black-box), à condition que
-    ces activités n'enfreignent pas l'Article 2.2.
-(c) Vous pouvez modifier les configurations, étendre ou personnaliser le
-    Logiciel uniquement via les Mécanismes de Personnalisation Autorisés.
+2.2. Les titulaires conservent leurs droits. Aucune autorisation implicite
+d’utiliser des marques, de se prévaloir d’une approbation ou d’utiliser des
+données personnelles ou services tiers. Vous conservez vos droits sur vos
+travaux. Avant une cession, le Concédant doit obtenir la reprise écrite des
+obligations restantes par son successeur. La cession seule ne le libère pas.
 
-2.2. Restrictions :
-(a) Interdiction de Rétro-ingénierie : Vous ne devez PAS décompiler, désassembler,
-    déchiffrer, effectuer d'ingénierie inverse ou tenter de dériver le code
-    source lisible par l'homme, les algorithmes internes ou les structures de
-    données propriétaires du Logiciel.
-(b) Interdiction de Modification Non Autorisée : Vous ne devez PAS corriger
-    (patch), injecter du code, altérer ou créer des œuvres dérivées des
-    fichiers binaires ou des composants essentiels du Logiciel par d'autres
-    moyens que les Mécanismes de Personnalisation Autorisés.
-(c) Interdiction de Redistribution : Vous ne devez PAS distribuer, redistribuer,
-    sous-licencier, louer, vendre ou héberger publiquement des miroirs du
-    Logiciel ou de ses binaires à des tiers sans le consentement préalable
-    écrit du Concédant.
+2.3. Toutes les versions du même produit sous CCCPL 2.0 constituent une
+gamme unique avec un délai commun aux versions, éditions, plateformes et
+branches. Une suite ou un remplacement présenté comme mise à niveau ou
+conservant essentiellement le code et la finalité en fait partie malgré un
+changement de nom ou de titulaire. Une bibliothèque commune ne suffit pas.
+Les nouveaux éléments proposés exclusivement à d’autres conditions sont
+exclus et ne retardent pas la transition.
 
+3. Période active
 
-3. ÉVÉNEMENT DÉCLENCHEUR DE FIN DE CYCLE (ABANDON ET INACTIVITÉ)
+3.1. Jusqu’à la transition, le Concédant Vous accorde pour la durée des
+droits d’auteur, sous réserve des sections 3 et 7, un droit mondial, non
+exclusif et incessible d’obtenir des copies autorisées, d’installer,
+stocker, exécuter et sauvegarder le Logiciel inchangé à des fins
+personnelles ou professionnelles internes. Personnel et prestataires ne
+peuvent agir que pour Vous, dans vos limites et sous obligations
+équivalentes. Vous répondez de leur respect.
 
-Le Logiciel passe automatiquement de la Période Active à la Phase de Continuité
-dès la survenance de l'un des événements suivants :
+3.2. L’avis peut fixer l’accès gratuit ou payant, le prix ou son calcul
+précis, les échéances, la durée, le renouvellement, le territoire, les
+usages, utilisateurs, appareils, installations, limites d’utilisation et
+autorisations d’hébergement. Ces conditions doivent être communiquées avant
+paiement et acceptation. À défaut, 3.1 s’applique gratuitement sans limites
+supplémentaires ni renouvellement automatique. Les changements exigent un
+accord et ne peuvent affecter les sections 4–6. À expiration, cessez l’usage
+actif. Après transition, aucune nouvelle redevance de licence ne court au
+titre de la section 3. Les sommes acquises restent dues sous réserve de la
+loi.
+Pour les licences payantes, préciser la redevance ou son calcul séparément
+des frais de service. La CCCPL n’impose aucun rapport d’utilisation.
 
-(a) Déclaration Explicite d'Arrêt : Le Concédant déclare, annonce ou marque
-    publiquement le Logiciel comme abandonné, obsolète (deprecated), en fin de
-    vie (EOL), ou archive (archived) son dépôt public principal ou son canal
-    officiel de distribution ; OU
-(b) Inactivité Prolongée : Une période de douze (12) mois civils consécutifs
-    s'écoule sans que le Concédant ne publie de mise à jour officielle, de
-    correctif de sécurité ou de nouvelle version binaire, et sans aucune
-    activité publique vérifiable de développement ou de maintenance du
-    Logiciel.
+3.3. Vous pouvez observer, tester et auditer le comportement et le trafic
+sur les systèmes que Vous êtes autorisé à tester, y compris par analyse en
+boîte noire. La personnalisation est admise via les interfaces documentées
+de configuration, scripts, modules et modifications. Vous pouvez distribuer
+et vendre des extensions autonomes sans éléments du Logiciel, sous réserve
+des droits distincts sur les outils et bibliothèques.
 
+3.4. Sauf permission expresse ici, autorisation écrite préalable ou droit
+impératif, sont interdits la rétro-ingénierie, la décompilation, le
+désassemblage, l’extraction de code protégé, le contournement des contrôles
+d’accès, les correctifs, le détournement de fonctions, l’injection de code
+et toute autre modification. Sous les mêmes réserves, il est interdit de
+partager l’accès, redistribuer, mettre en miroir, vendre, louer,
+sous-licencier ou offrir les fonctions comme service hébergé à des tiers.
+Vous pouvez fournir les résultats ordinaires d’un usage permis.
+Le point 8.2 s’applique à toutes ces restrictions, notamment à la
+décompilation pour interopérabilité ou correction d’erreurs et à la revente.
 
-4. PHASE DE CONTINUITÉ (ACCÈS OUVERT ET LIBERTÉ DE FORK)
+4. Transition automatique
 
-Dès la survenance d'un Événement Déclencheur de Fin de Cycle :
+4.1. La transition intervient au premier de ces événements — l’annonce
+publique sans équivoque par le Concédant de l’arrêt définitif du support (ou
+la date d’arrêt annoncée si elle est ultérieure) ou l’écoulement de 12 mois
+civils consécutifs sans version conforme à 4.3. Une mention d’obsolescence,
+une migration ou un archivage seuls ne suffisent pas. Une annonce ne retire
+pas rétroactivement de droits et ne prolonge pas le délai d’inactivité.
 
-4.1. Levée Universelle des Restrictions :
-Toutes les interdictions stipulées à l'Article 2.2 de la présente Licence sont
-définitivement et irrévocablement annulées. Toute personne ou entité détenant
-ou obtenant une copie du Logiciel bénéficie d'une licence perpétuelle,
-mondiale, gratuite et non exclusive pour :
-(a) Effectuer de la rétro-ingénierie, décompiler, désassembler et analyser le
-    code binaire ;
-(b) Modifier, adapter, corriger les bogues et créer des œuvres dérivées du
-    Logiciel ;
-(c) Distribuer, partager et redistribuer le binaire original, les binaires
-    modifiés et les ressources associées sans l'autorisation du Concédant.
+4.2. Le délai court depuis la première fourniture à un destinataire sous
+CCCPL 2.0 ou la dernière version admissible avant transition si elle est
+postérieure. Il expire à la même heure UTC du jour correspondant 12 mois
+plus tard ou, à défaut, le dernier jour du mois. Si seule la date est
+vérifiable, retenir 00:00 UTC. Une version à l’échéance ou après arrive trop
+tard.
 
-4.2. Obligation de Libération du Code Source :
-Le Concédant est contractuellement et éthiquement tenu de rendre le code source
-complet et lisible par l'homme publiquement accessible sous une licence Open
-Source (telle que MIT, Apache 2.0 ou GPLv3) dans un délai de trente (30) jours
-civils suivant l'Événement Déclencheur.
+4.3. Seule compte une compilation fonctionnelle sous CCCPL 2.0 réellement
+accessible au public, même aux conditions payantes ordinaires. Elle doit
+améliorer sensiblement les fonctionnalités, la fiabilité, la compatibilité,
+la sécurité, l’accessibilité ou les performances. Le Concédant publie sur le
+canal officiel des preuves datées et vérifiables de disponibilité,
+d’identité de la compilation et de changements réels. Retenir la plus
+tardive des deux dates de disponibilité et de publication, heure comprise.
+Les commits, rapports, retouches esthétiques, renumérotations,
+reconditionnements, compilations privées et offres fictives ne comptent pas.
+Comparer la compilation du Concédant aux précédentes compilations
+officielles de même usage. Une réédition ou le simple rétablissement d’une
+fonction délibérément retirée pour relancer le délai ne compte pas.
 
-4.3. Droit Subsidiaire de Reconstruction du Code Source :
-Si le Concédant ne publie pas le code source conformément à l'Article 4.2, tous
-les utilisateurs et développeurs disposent du droit explicite de reconstruire le
-code source à partir des binaires par rétro-ingénierie, et de publier, distribuer
-et concéder sous licence MIT ou toute autre licence Open Source le code ainsi
-reconstruit.
+4.4. Aucune demande, confirmation, publication des sources ou décision
+judiciaire n’est nécessaire. Chacun peut utiliser des preuves fiables, dont
+des archives indépendantes. La suppression de traces, le changement de nom,
+de titulaire ou de canal et la simple reprise du développement ne
+réinitialisent pas le délai et n’annulent pas la transition.
 
+4.5. Toute la gamme est concernée. L’arrêt d’une seule branche ne suffit
+pas. Les versions ultérieures de la gamme sous CCCPL 2.0 relèvent de la
+section 5 dès diffusion, avec chacune son propre délai de livraison de 30
+jours à compter de celle-ci.
 
-5. PROPRIÉTÉ INTELLECTUELLE
+4.6. L’insolvabilité, la procédure collective, la nomination d’un
+administrateur ou le refus d’exécuter le contrat ne déclenchent pas à eux
+seuls la transition, ne réinitialisent pas le délai et ne mettent pas fin
+aux droits sous CCCPL. Les sections 4–6 restent applicables sous réserve des
+règles impératives d’insolvabilité et des décisions judiciaires
+contraignantes. Les droits légaux de conserver les licences et de demander
+la remise sont réservés. Vous exercez personnellement toute option.
 
-Pendant la Période Active, le Logiciel est concédé sous licence et non vendu. Le
-Concédant conserve tous les droits de propriété intellectuelle sur le Logiciel.
+5. Droits à la transition
 
+5.1. Dès la fourniture de chaque version, le Concédant accorde à chaque
+destinataire les droits de cette section sur le Logiciel, y compris les
+binaires, les sources originales et ses éléments dans les sources
+reconstituées. Ils deviennent automatiquement exerçables à la transition
+sans nouveau consentement. La même offre directe vaut pour chaque
+destinataire ultérieur, avec effet à réception si la transition a déjà eu
+lieu. Chacun peut choisir la licence MIT
+(https://opensource.org/license/mit) indépendamment de la liste OSI ou toute
+version de licence approuvée par l’Open Source Initiative (OSI) à la date
+UTC initiale de transition de la gamme, y compris pour 4.5. Seuls
+conviennent les textes applicables aux parties réelles et au Logiciel sans
+modification de fond. Remplir les champs prévus. Les changements ultérieurs
+de liste sont sans effet (https://opensource.org/licenses).
 
-6. EXCLUSION DE GARANTIES ET LIMITATION DE RESPONSABILITÉ
+5.2. Chaque destinataire choisit indépendamment en exerçant les droits selon
+une licence et peut invoquer séparément une autre option disponible. Le
+Concédant accorde les droits prévus par la licence choisie, dont les
+éventuels droits de brevet, sous ses conditions. Respectez celles-ci,
+notamment les mentions, l’attribution et les obligations de fourniture des
+sources et de partage applicables. Indiquez la licence et sa version lors de
+la transmission de copies si elle l’exige. Aucune limite ou redevance de la
+section 3 ni condition supplémentaire de la CCCPL ne s’applique à ces
+droits. Chaque offre est irrévocable pour la durée des droits sous réserve
+des règles de résiliation de la licence choisie.
 
-LE LOGICIEL EST FOURNI « EN L'ÉTAT » (« AS IS ») ET « SELON DISPONIBILITÉ », SANS
-GARANTIE D'AUCUNE SORTE. EN AUCUN CAS LE CONCÉDANT NE SERA TENU RESPONSABLE DES
-DOMMAGES OU PERTES RÉSULTANT DE L'UTILISATION DU LOGICIEL.
+5.3. Indépendamment de ce choix, dès la transition le Concédant autorise
+irrévocablement chacun à titre gratuit, mondial et non exclusif pour toute
+la durée des droits à examiner, rétroconcevoir, décompiler, désassembler,
+reconstituer, tester, modifier et compiler le Logiciel, y compris
+l’adaptation du client à un service compatible. Aucun délai d’attente.
+Publication, diffusion et autres usages sont immédiatement possibles selon
+5.1–5.2. Aucun accès aux systèmes ou données d’autrui n’est autorisé.
+Dès la transition, le Concédant autorise aussi à ces fins, dans la limite de
+ses pouvoirs, l’adaptation ou la suppression locale licite de ses propres
+contrôles d’activation du client. Cela ne permet pas de contourner des
+protections tierces ni de diffuser des outils de contournement.
 
+5.4. Le choix du distributeur ne réduit pas l’offre directe sur les éléments
+du Concédant et ne change pas la licence des éléments ou ajouts d’autrui.
+Une œuvre combinée ne peut être diffusée qu’en respectant toutes les
+conditions applicables.
 
-7. LOI APPLICABLE
+6. Fourniture des sources
 
-Cette Licence est régie et interprétée conformément aux lois de
-[JURIDICTION / PAYS].
+6.1. Dès chaque diffusion, le Concédant conserve et sauvegarde les sources
+complètes. Dans les 30 jours civils suivant la transition, il doit les
+publier pour chaque compilation couverte avec l’offre intégrale de la
+section 5, les mentions de droit d’auteur et une référence datée aux
+licences admissibles, annoncer publiquement leur emplacement et maintenir le
+téléchargement public gratuit sans inscription pendant au moins trois ans.
+En cas d’indisponibilité, publier rapidement un lien de remplacement. Tout
+Licencié, même ancien, peut exiger l’exécution et exercer les recours
+légaux.
+
+6.2. Fournir la forme réellement privilégiée pour les modifications, dont
+ressources modifiables, scripts de compilation et d’installation, versions
+des dépendances, correctifs, exemples de configuration, spécifications
+d’interfaces, instructions, textes de licences et mentions requis. Un
+développeur compétent doit pouvoir compiler, installer, exécuter et modifier
+un client équivalent ou autre programme livré, sous réserve de 6.4. Du code
+obscurci, des squelettes ou des binaires seuls ne suffisent pas.
+
+6.3. Retirer données personnelles, identifiants d’accès, clés privées et
+secrets sans rapport. Fournir exemples sûrs, instructions de génération des
+clés et substituts fonctionnels. Identifier dépendances externes, conditions
+et sources licites. Le Concédant doit obtenir les permissions suffisantes ou
+des substituts licites pour les composants indispensables indisponibles du
+programme livré. Rien n’impose la divulgation de secrets de tiers, un accès
+non autorisé ou un acte illicite.
+
+6.4. En cas de dépendance à un service, l’obligation couvre le client livré
+et la documentation de ses protocoles suffisante pour créer un service
+compatible, notamment authentification, activation, formats des messages,
+états et erreurs. Elle exclut le code serveur non livré et toute obligation
+d’exploiter, remplacer ou garantir l’accès au service ou de permettre un
+usage hors ligne.
+
+6.5. Conserver une sauvegarde vérifiée des sources de chaque compilation et
+de l’avis signé hors des systèmes de production. Indiquer dans l’avis si un
+dépositaire indépendant détient une copie. Le dépôt est recommandé et
+facultatif. En cas de dépôt, le Concédant doit obtenir un accord écrit
+identifiant les compilations et donnant aux destinataires le droit direct de
+demander et recevoir les sources déposées à la transition sans nouveau
+consentement. Autoriser à l’avance le dépositaire à vérifier l’événement et
+à publier selon 6.1, sous confidentialité avant la transition. Indiquer le
+contact et la procédure de demande dans l’avis. L’absence de dépôt ou de
+remise ne retarde pas la section 5.
+
+7. Manquement
+
+7.1. En cas de manquement substantiel à la section 3, le Concédant peut
+résilier vos droits actifs par notification écrite décrivant le manquement
+et accordant 30 jours dès réception pour y remédier. La résiliation ne prend
+effet que si le manquement persiste à l’échéance. Le Concédant peut demander
+des mesures urgentes contre un dommage continu.
+La résiliation unilatérale est limitée aux motifs et procédures permis par
+la loi applicable. Si une décision judiciaire est requise, l’avis seul ne
+met pas fin aux droits.
+
+7.2. À la résiliation, cessez l’usage et supprimez les copies sauf
+autorisation indépendante ou conservation légalement obligatoire. Expiration
+ou résiliation n’affectent ni les créances acquises, ni les sections 4–6, ni
+les autres licences. La transition n’excuse pas les manquements antérieurs.
+
+8. Dispositions générales
+
+8.1. Sous réserve des engagements exprès et dans les limites légales, le
+Logiciel est fourni en l’état sans garantie d’adéquation, de qualité, de
+titularité ou d’absence de contrefaçon. Dans ces limites, le Concédant
+exclut sa responsabilité pour dommages indirects ou consécutifs, manque à
+gagner et perte de données. Sont exclus de ces limitations la fraude, la
+faute intentionnelle ou lourde, les dommages corporels et toute
+responsabilité impérative.
+
+8.2. La loi et les tribunaux compétents résultent des règles normalement
+applicables sans choix de pays ni de juridiction exclusive. Les droits et
+recours impératifs prévalent, dont la protection des consommateurs et les
+droits impératifs de sauvegarde, étude, correction d’erreurs,
+interopérabilité et revente. Une disposition inapplicable est dissociable
+dans la mesure permise. L’absence de mise en œuvre ne vaut pas renonciation.
+
+8.3. Seules les versions proposées sous le présent texte y sont soumises.
+Une nouvelle licence, une modification du site ou des conditions futures ne
+modifient pas les droits déjà accordés et ne libèrent pas le Concédant de
+ses obligations existantes.
+
+8.4. La transition et le point 6.4 ne suppriment pas les obligations
+convenues de service ou d’assistance. Les droits impératifs de conformité,
+mise à jour, rétractation, remboursement et autres recours demeurent.
+L’irrévocabilité est soumise aux droits légaux de résiliation auxquels on ne
+peut renoncer.

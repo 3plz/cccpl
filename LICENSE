@@ -1,119 +1,259 @@
 CONDITIONAL CONTINUITY CLOSED PROPRIETARY LICENSE (CCCPL)
-Version 1.0
+Version 2.0
 
-Copyright (c) 2026 3plz. All rights reserved.
+License text © 2026 3plz. Anyone may reproduce and distribute this text
+unchanged to license any product, and make and distribute translations
+clearly marked as such. Only the English original controls, subject to
+mandatory law. This permission concerns the document alone. 3plz is not a
+party by authorship.
 
-===============================================================================
-IMPORTANT NOTICE:
-This Software is proprietary and protected by copyright and intellectual
-property laws. By downloading, installing, or using the Software, You agree to
-the terms of this Conditional Continuity Closed Proprietary License ("License").
-===============================================================================
+1. Application
 
-1. DEFINITIONS
+1.1. The Licensor is the person or entity offering a release under CCCPL 2.0
+with authority to grant these rights. You (Licensee) are the individual
+accepting or the entity on whose behalf an authorized representative
+accepts.
 
-"Licensor" means 3plz.
-"Software" means the computer program provided by Licensor in binary or
-executable format, including any accompanying files, documentation, and data.
-"Licensee" (or "You") means any individual or legal entity utilizing the
-Software under this License.
-"Authorized Customization Mechanisms" means official plugin interfaces, scripting
-APIs, configuration files, and modding tools intentionally and explicitly
-provided by Licensor within or alongside the Software.
-"Sunset Trigger Event" means the occurrence of any condition specified in
-Section 3 of this License.
-"Active Period" means the period prior to the occurrence of a Sunset Trigger
-Event.
-"Continuity Phase" means the period following the occurrence of a Sunset
-Trigger Event.
+1.2. With each release the Licensor must supply this text and a durable
+release notice identifying the Licensor, contact, product, build, release
+date, first covered release date, copyright notices, official public
+channel, source publication location, access terms and any exclusions. The
+notice may fill in only the choices expressly allowed here. An omission does
+not postpone the transition or diminish rights in an identifiable release
+expressly offered under CCCPL 2.0.
+The Licensor must sign and date the notice and attach the MIT text with the
+applicable copyright notices, clearly marked for use only upon transition.
 
+1.3. By offering the release the Licensor makes the grants and undertakes
+the duties below. After a reasonable opportunity to read and save both
+documents, You accept by express agreement or by knowingly installing or
+running the release under these terms. Mere receipt is insufficient. Without
+acceptance, rely only on independent rights, including section 5 once
+effective.
 
-2. TERMS DURING THE ACTIVE PERIOD
+2. Scope and ownership
 
-During the Active Period, the Software is licensed under the following terms:
+2.1. Software means the identified executable release and its corresponding
+source, documentation (including 6.4), assets and supporting files to the
+extent licensable by the Licensor. Separately licensed components retain
+their own terms. The Licensor must identify them and their terms before
+distribution, honor all applicable source obligations from the outset and
+obtain rights from contributors sufficient to perform this license. The
+Licensor may not exclude its own essential code by relabeling it or impose
+separate terms that defeat sections 4–6.
 
-2.1. Permitted Uses:
-(a) You may install and execute the Software in its original binary format.
-(b) You may inspect, audit, monitor, and study the execution, behavior, and
-    external communications of the Software through dynamic analysis and
-    black-box testing methods, provided such activity does not breach Section 2.3.
-(c) You may modify configurations, extend, or customize the Software solely
-    through Authorized Customization Mechanisms.
+2.2. Rights remain with their holders. No right to trademarks, endorsement,
+personal data or third-party services is implied. You retain rights in Your
+own work. Before transferring rights, the Licensor must secure written
+assumption of outstanding duties by the successor. A transfer alone does not
+discharge the Licensor.
 
-2.2. Restrictions:
-(a) No Reverse Engineering: You shall NOT decompile, disassemble, decrypt,
-    reverse engineer, or attempt to derive the human-readable source code,
-    internal algorithms, or proprietary data structures of the Software.
-(b) No Unauthorized Modification: You shall NOT patch, hook, inject code into,
-    alter, or create derivative works of the binary files or core components
-    of the Software through any means other than Authorized Customization
-    Mechanisms.
-(c) No Redistribution: You shall NOT distribute, redistribute, sublicense,
-    rent, lease, vend, or publicly mirror the Software or its binaries to any
-    third party without prior written consent from the Licensor.
+2.3. All releases of the same product under CCCPL 2.0 form one line with one
+clock across versions, editions, platforms and branches. A continuation or
+replacement marketed as an upgrade or maintaining substantially the same
+code and purpose remains in that line despite renaming or transfer. A shared
+library alone is insufficient. New material offered solely under other terms
+is outside this grant and cannot delay transition of covered releases.
 
+3. Active period
 
-3. SUNSET TRIGGER EVENT (ABANDONMENT & INACTIVITY)
+3.1. Until transition the Licensor grants You a worldwide, non-exclusive,
+non-transferable right for the copyright term, subject to sections 3 and 7,
+to obtain authorized copies, install, store, run and back up the unmodified
+Software for personal or internal business use. Your personnel and
+contractors may act solely for You under equivalent duties within Your
+limits. You are responsible for their compliance.
 
-The Software shall automatically transition from the Active Period to the
-Continuity Phase upon the occurrence of either of the following events:
+3.2. The notice may specify free or paid access, fees or a definite method
+of calculation, payment dates, duration, renewal, territory, purposes,
+users, devices, deployments, usage limits and hosting permissions. Terms
+must be disclosed before payment and acceptance. Silence means free use
+under 3.1 without additional limits or automatic renewal. Changes require
+agreement and cannot affect sections 4–6. On expiry stop active use. No new
+license fees accrue under section 3 after transition. Accrued amounts remain
+payable subject to law.
+For paid licenses, specify the license fee or its calculation separately
+from service charges. CCCPL requires no usage reports.
 
-(a) Explicit Discontinuation: The Licensor publicly marks, declares, or
-    announces the Software as abandoned, discontinued, deprecated, end-of-life
-    (EOL), or archives its primary public repository or official distribution
-    channel; OR
-(b) Prolonged Inactivity: A period of twelve (12) consecutive calendar months
-    elapses during which the Licensor releases no official updates, security
-    patches, bug fixes, or new binary builds, and provides no verifiable public
-    development or maintenance activity for the Software.
+3.3. You may observe, test and audit behavior and traffic on systems You are
+authorized to test, including by black-box analysis. You may customize
+through documented configuration, scripting, plugin and mod interfaces. You
+may distribute and sell independent extensions containing no Software,
+subject to separate rights in any tools or libraries used.
 
+3.4. Except as expressly permitted here, by prior written authorization or
+by mandatory law, You may not reverse engineer, decompile, disassemble,
+extract protected code, bypass access controls, patch, hook, inject code or
+otherwise modify the Software. Subject to the same exceptions, You may not
+share access, redistribute, mirror, sell, rent, sublicense or offer its
+functionality to others as a hosted service. You may supply the ordinary
+output of permitted use.
+Section 8.2 applies to all these restrictions, including those on
+decompilation for interoperability or error correction and on resale.
 
-4. CONTINUITY PHASE (OPEN ACCESS & FREEDOM TO FORK)
+4. Automatic transition
 
-Immediately upon the occurrence of a Sunset Trigger Event:
+4.1. Transition occurs at the earlier of (a) the Licensor's unambiguous
+public announcement of permanent discontinuation of support (or the
+announced end date if later), and (b) completion of 12 consecutive calendar
+months without a qualifying release. A deprecation label, migration or
+archiving alone is insufficient. A declaration cannot retroactively withdraw
+rights or extend the inactivity deadline.
 
-4.1. Universal Lifting of Restrictions:
-All prohibitions specified in Section 2.2 of this License are permanently and
-irrevocably waived and voided. Any person or entity holding or obtaining a copy
-of the Software is granted a perpetual, worldwide, royalty-free, non-exclusive
-license to:
-(a) Reverse engineer, decompile, disassemble, and analyze the binary code;
-(b) Modify, adapt, patch, repair, and create derivative works of the Software;
-(c) Distribute, share, and redistribute the original binary, modified binaries,
-    and associated assets without requiring consent from the Licensor.
+4.2. Count from the first supply to any recipient under CCCPL 2.0 or, if
+later, the last qualifying release before transition. Use the same UTC time
+on the corresponding date 12 months later, or the month's last day if
+needed. Use 00:00 UTC when only the date is verifiable. A release at or
+after the deadline is too late.
 
-4.2. Mandatory Source Code Release Obligation:
-The Licensor is contractually and ethically obligated to make the complete,
-human-readable source code of the Software publicly accessible (e.g., on a public
-code repository or archive) under an Open Source license (such as MIT, Apache 2.0,
-or GPLv2) within thirty (30) calendar days following the Sunset Trigger Event.
+4.3. Only a working build under CCCPL 2.0 made genuinely available to the
+public, including on ordinary paid terms, qualifies. It must materially
+improve functionality, reliability, compatibility, security, accessibility
+or performance. The Licensor must publish in the official channel dated,
+verifiable evidence of availability, build identity and actual changes.
+Count from the later of availability and publication. Commits, reports,
+cosmetic changes, version bumps, repackaging, private builds and token
+offers do not qualify. Compare the Licensor's build with prior official
+builds for the same use. A reissue or merely restoring a feature
+deliberately removed to reset the clock does not count.
 
-4.3. Fallback Source Reconstruction Right:
-If the Licensor fails or is unable to publish the source code pursuant to
-Section 4.2, all users and developers are granted the express right to
-reconstruct source code from the binaries via reverse engineering, and to
-publicly publish, distribute, and license such reconstructed source code under
-the MIT License or any other open-source license.
+4.4. No demand, confirmation, publication of source or court order is
+needed. Anyone may use reliable evidence, including independent archives.
+Deleting records, renaming, transfer of rights, changing channels or
+resuming development alone cannot restart the clock or reverse transition.
 
+4.5. The event concerns the entire line. Ending one branch alone does not
+trigger it. Later CCCPL 2.0 releases in that line enter section 5 at
+release, with their own 30-day delivery period from release.
 
-5. INTELLECTUAL PROPERTY
+4.6. Insolvency, bankruptcy proceedings, appointment of an administrator or
+rejection of a contract do not by themselves trigger transition, reset the
+deadline or terminate rights under CCCPL. Sections 4–6 continue to apply
+subject to mandatory insolvency law and binding court orders. All statutory
+rights to retain licenses and request delivery are reserved. This license
+makes no election for You.
 
-During the Active Period, the Software is licensed, not sold. Licensor retains
-all ownership, title, and intellectual property rights in and to the Software,
-subject only to the rights granted herein.
+5. Rights on transition
 
+5.1. Upon supply of each release, the Licensor hereby grants each recipient
+the rights in this section in the Software, including binaries, original
+source and the Licensor's material in reconstructed source. These rights
+become exercisable automatically at transition, without further consent. The
+same grant is offered directly to every later recipient, effective on
+receipt if already transitioned. Each recipient may choose the MIT License
+(https://opensource.org/license/mit) independently of the OSI list, or any
+license version approved by the Open Source Initiative (OSI) as of the
+line's original UTC transition date, including for 4.5. Only texts
+applicable to the actual parties and Software without substantive changes
+qualify. Fill permitted fields. Later list changes do not affect the choices
+(https://opensource.org/licenses).
 
-6. DISCLAIMER OF WARRANTIES
+5.2. Each recipient independently selects any such license by exercising
+rights under it and may separately rely on another available alternative.
+The Licensor grants the rights specified by the selected license, including
+any applicable patent grants, subject to its conditions. Comply with that
+license, including applicable notices, attribution, source and sharing
+duties. Identify the selected license and version when passing on copies as
+required by it. No section 3 limits, fees or additional CCCPL conditions
+apply to those rights. Each offer is irrevocable for the duration of the
+relevant rights, subject to the selected license's own termination rules.
 
-THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
-KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
-IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, LOSS OF DATA,
-LOSS OF PROFITS, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+5.3. Independently, from transition the Licensor irrevocably permits
+everyone worldwide, free of charge and non-exclusively for the full rights
+term, to inspect, reverse engineer, decompile, disassemble, reconstruct,
+test, modify and build the Software, including adapting the client for a
+compatible service. No waiting period applies. Publication, distribution and
+other use may proceed immediately under 5.1–5.2. No access to another
+person's systems or data is authorized.
+From transition the Licensor also authorizes lawful local adaptation or
+removal of its own client activation checks for these purposes, within its
+authority. This gives no permission to bypass third-party controls or
+distribute circumvention tools.
 
+5.4. A distributor's choice cannot narrow the direct offer for the
+Licensor's material. The choice does not relicense third-party material or
+others' additions. A combined work may be distributed only if all applicable
+terms are satisfied.
 
-7. GOVERNING LAW
+6. Source delivery
 
-This License shall be governed by and construed in accordance with the laws of
-[JURISDICTION / COUNTRY], without giving effect to any choice of law rules.
+6.1. From each release the Licensor must retain and back up its complete
+source. Within 30 calendar days after transition the Licensor must publish
+it for each covered build with the full section 5 offer, copyright notices
+and a dated reference to the eligible licenses, announce the location
+publicly and maintain free public downloads without registration for at
+least three years. Provide a public replacement link promptly if a location
+fails. Each Licensee, including a former Licensee, may demand performance
+and pursue remedies available by law.
+
+6.2. Supply the actual preferred form for editing, including editable
+assets, build and installation scripts, dependency versions, patches,
+configuration examples, interface specifications, instructions and all
+required license texts and notices. A competent developer must be able to
+build, install, run and modify an equivalent client or other delivered
+program, subject to the external service dependency below. Obfuscated code,
+stubs or binaries alone do not suffice.
+
+6.3. Remove personal data, credentials, private keys and unrelated secrets.
+Supply safe examples, key generation instructions and functional
+substitutes. Identify external dependencies, their terms and lawful sources.
+The Licensor must secure sufficient permissions or provide lawful
+replacements for unavailable essential components of the delivered program.
+Nothing requires disclosing others' secrets, unauthorized access or unlawful
+acts.
+
+6.4. For a service-dependent program the duty covers the delivered client
+and documentation of the protocols it uses, including authentication,
+activation, message formats, state and errors sufficient to implement a
+compatible service. It excludes undelivered server code and any duty to
+operate, replace or ensure access to a service or enable offline use.
+
+6.5. Keep a tested backup of each build's source and signed notice separate
+from production systems. State in the notice whether an independent
+custodian holds a copy. Deposit is recommended and voluntary. If used, the
+Licensor must secure a written agreement identifying the builds and giving
+recipients a direct right to request and obtain the deposited source at
+transition without fresh consent. The custodian must be authorized in
+advance to verify the event and publish under 6.1, with confidentiality
+before transition. Include contact and request instructions in the notice. A
+missing deposit or failure to deliver does not delay section 5.
+
+7. Breach
+
+7.1. For a material breach of section 3 the Licensor may terminate Your
+active rights by written notice describing the breach and allowing 30 days
+from receipt to cure. Termination takes effect only if uncured at that
+deadline. The Licensor may seek urgent relief against ongoing harm.
+Unilateral termination is available only on grounds and by procedures
+permitted by applicable law. Where judicial termination is required, notice
+alone does not end rights.
+
+7.2. On termination stop use and delete copies except those independently
+authorized or legally required to be retained. Expiry or termination does
+not affect accrued claims, sections 4–6 or rights under other licenses.
+Transition does not excuse earlier breaches.
+
+8. General terms
+
+8.1. Except for express commitments and to the extent allowed by law, the
+Software is provided as is, without warranties of fitness, quality, title or
+non-infringement. The Licensor excludes liability for indirect and
+consequential loss, lost profits and lost data to that extent. No exclusion
+covers fraud, deliberate misconduct, gross negligence, personal injury or
+liability that cannot lawfully be excluded.
+
+8.2. Applicable law and competent courts are determined by the rules that
+otherwise apply. No country or exclusive forum is chosen. Mandatory rights
+and remedies prevail, including consumer protections and any non-waivable
+rights of backup, study, error correction, interoperability and resale. An
+unenforceable provision is severable to the extent allowed by law. Failure
+to enforce a term does not waive it.
+
+8.3. This version applies only to releases offered under it. A new license
+version, website edit or change of terms for future releases does not amend
+existing grants or release the Licensor from existing duties.
+
+8.4. Transition and section 6.4 do not cancel agreed service or support
+obligations. Mandatory rights to conformity, updates, withdrawal, refunds
+and other remedies remain intact. Irrevocability is subject to non-waivable
+statutory termination rights.

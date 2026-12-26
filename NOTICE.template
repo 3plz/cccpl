@@ -1,0 +1,76 @@
+CCCPL 2.0 — Release notice / Уведомление о выпуске
+
+This release is offered under the accompanying CCCPL 2.0.
+The Licensor grants the section 5 rights upon supply of this build.
+They may be exercised only from transition under section 4.
+The Licensor undertakes the publication duties in section 6.
+К этому выпуску применяется прилагаемая CCCPL 2.0.
+Лицензиар предоставляет права по разделу 5 при передаче этой сборки.
+Осуществлять их можно только с момента перехода по разделу 4.
+Лицензиар принимает обязательства по публикации из раздела 6.
+
+Licensor and contact / Лицензиар и контакт:
+Product, line and former names / Продукт, линейка и прежние названия:
+Version, build ID and release time (UTC) / Версия, сборка и дата со временем (UTC):
+First supply under CCCPL 2.0 (UTC) / Первая передача под CCCPL 2.0 (UTC):
+Copyright notices / Сведения о правообладателях:
+Official public channel / Официальный публичный канал:
+Build availability and changes (URL) / Доступность сборки и изменения (ссылка):
+Source publication location / Адрес для публикации исходников:
+Covered files and assets / Охваченные файлы и ресурсы:
+Exclusions and separate licenses / Исключения и отдельные лицензии:
+Third-party components, terms and sources / Сторонние компоненты, условия и исходники:
+Supported extension interfaces / Разрешённые способы расширения:
+External services and dependencies / Внешние службы и зависимости:
+
+Source custody / Хранение исходников
+Independent deposit (yes/no) / Независимое хранение (да/нет):
+If yes, custodian and contact / Если да, хранитель и контакт:
+Covered builds and deposit reference / Сборки и номер соглашения:
+Request procedure and evidence / Порядок запроса и подтверждающие сведения:
+
+Active period only / Только на активный период
+Free or paid / Бесплатно или платно:
+License fee or calculation, currency, due dates / Лицензионная плата или расчёт, валюта и сроки:
+Separate service fees and support term / Отдельная плата за услуги и срок поддержки:
+Cancellation, refunds and contact / Отмена, возврат средств и контакт:
+Term, renewal and expiry / Срок, продление и окончание доступа:
+Territory and purposes / Территория и цели использования:
+Users, devices, deployments / Пользователи, устройства и установки:
+Usage limits and hosting / Лимиты использования и хостинг:
+
+This notice cannot change sections 4–6 or select a license for recipients.
+Уведомление не изменяет разделы 4–6 и не определяет выбор лицензии за получателей.
+
+Authorized signatory and capacity / Подписант и полномочия:
+Signature and date (UTC) / Подпись и дата (UTC):
+
+--------------------------------------------------------------------------
+MIT License — effective ONLY upon transition under CCCPL 2.0 sections 4–5
+Лицензия MIT — действует ТОЛЬКО после перехода по разделам 4–5 CCCPL 2.0
+
+This option covers the Licensor's material as defined in section 5.
+It does not grant active-period rights or limit other choices.
+Этот вариант охватывает материалы Лицензиара по разделу 5. Он не даёт
+прав в активный период и не ограничивает другие варианты выбора.
+
+Copyright (c) <year> <copyright holder(s)>
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

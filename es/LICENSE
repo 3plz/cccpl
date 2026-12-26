@@ -1,127 +1,276 @@
-LICENCIA PROPIETARIA DE CONTINUIDAD CONDICIONAL (CCCPL)
-Versión 1.0
+CONDITIONAL CONTINUITY CLOSED PROPRIETARY LICENSE (CCCPL)
+Versión 2.0 — Traducción al español
 
-Copyright (c) 2026 3plz. Todos los derechos reservados.
+Texto de la licencia © 2026 3plz. Se permite reproducir y distribuir este
+texto sin cambios para licenciar cualquier producto y crear y distribuir
+traducciones claramente identificadas. Prevalece el original inglés salvo
+norma imperativa. Este permiso solo abarca el documento. Su autoría no
+convierte a 3plz en parte del contrato.
 
-===============================================================================
-AVISO IMPORTANTE:
-Este Software es propietario y está protegido por las leyes de derechos de
-autor y propiedad intelectual. Al descargar, instalar o utilizar el Software,
-Usted acepta quedar vinculado por los términos de esta Licencia Propietaria de
-Continuidad Condicional ("Licencia").
-===============================================================================
+1. Aplicación
 
-1. DEFINICIONES
+1.1. El Licenciante es la persona o entidad que ofrece una entrega bajo
+CCCPL 2.0 con facultad para conceder estos derechos. Usted (Licenciatario)
+es la persona que acepta o la entidad por la que acepta un representante
+autorizado.
 
-"Licenciante" significa 3plz.
-"Software" significa el programa informático proporcionado por el Licenciante
-en formato binario o ejecutable, incluyendo cualquier archivo adjunto,
-documentación y datos.
-"Licenciatario" (o "Usted") significa cualquier persona física o jurídica que
-utilice el Software bajo esta Licencia.
-"Mecanismos de Personalización Autorizados" significa las interfaces de
-plugins oficiales, API de scripting, archivos de configuración y herramientas
-de modificación (modding) proporcionadas expresa e intencionadamente por el
-Licenciante dentro o junto al Software.
-"Evento Desencadenante de Caducidad" significa el acaecimiento de cualquiera de
-las condiciones especificadas en la Sección 3 de esta Licencia.
-"Período Activo" significa el período anterior al acaecimiento de un Evento
-Desencadenante de Caducidad.
-"Fase de Continuidad" significa el período posterior al acaecimiento de un
-Evento Desencadenante de Caducidad.
+1.2. Con cada entrega el Licenciante facilitará este texto y un aviso en
+soporte duradero con su identidad, contacto, producto, compilación, fecha de
+entrega, fecha de la primera entrega cubierta, avisos de derechos de autor,
+canal público oficial, ubicación para publicar las fuentes, condiciones de
+acceso y exclusiones. Solo caben las opciones expresamente previstas. Las
+omisiones no retrasan la transición ni reducen derechos sobre una entrega
+identificable ofrecida expresamente bajo CCCPL 2.0.
+El Licenciante debe firmar y fechar el aviso y adjuntar el texto MIT con los
+avisos de derechos de autor pertinentes, indicando claramente que solo se
+aplica desde la transición.
 
+1.3. Al ofrecer la entrega el Licenciante concede los derechos y asume las
+obligaciones siguientes. Tras una oportunidad razonable de leer y guardar
+ambos documentos, Usted acepta expresamente o al instalar o ejecutar
+conscientemente la entrega bajo estas condiciones. La mera recepción no
+basta. Sin aceptación solo caben derechos independientes, incluida la
+sección 5 cuando surta efecto.
 
-2. TÉRMINOS DURANTE EL PERÍODO ACTIVO
+2. Alcance y titularidad
 
-Durante el Período Activo, el Software se licencia bajo los siguientes términos:
+2.1. El Software comprende la entrega ejecutable indicada con sus fuentes,
+documentación (incluido 6.4), recursos y archivos auxiliares en la medida en
+que el Licenciante pueda licenciarlos. Los componentes con licencia separada
+conservan sus condiciones. El Licenciante debe identificarlos y precisar sus
+términos antes de distribuir, cumplir desde el inicio las obligaciones de
+facilitar fuentes y obtener de los colaboradores derechos suficientes para
+cumplir esta licencia. El Licenciante no podrá excluir su código esencial
+cambiando su etiqueta ni imponer condiciones separadas que anulen las
+secciones 4–6.
 
-2.1. Usos Permitidos:
-(a) Puede instalar y ejecutar el Software en su formato binario original.
-(b) Puede inspeccionar, auditar, monitorizar y estudiar la ejecución,
-    comportamiento y comunicaciones de red del Software mediante análisis
-    dinámico y pruebas de caja negra (black-box), siempre que dicha actividad
-    no infrinja la Sección 2.2.
-(c) Puede modificar configuraciones, ampliar o personalizar el Software
-    únicamente a través de los Mecanismos de Personalización Autorizados.
+2.2. Los titulares conservan sus derechos. No se presume permiso para usar
+marcas, alegar respaldo, utilizar datos personales ni acceder a servicios
+ajenos. Usted conserva sus derechos sobre su trabajo. Antes de transmitir
+derechos el Licenciante debe conseguir que el sucesor asuma por escrito las
+obligaciones pendientes. La transmisión por sí sola no libera al
+Licenciante.
 
-2.2. Restricciones:
-(a) Prohibición de Ingeniería Inversa: NO descompilará, desensamblará,
-    descifrará ni aplicará ingeniería inversa al Software, ni intentará de
-    ningún modo derivar el código fuente legible por humanos, algoritmos
-    internos o estructuras de datos propietarias.
-(b) Prohibición de Modificaciones No Autorizadas: NO aplicará parches (patch),
-    inyecciones de código, alteraciones ni creará obras derivadas de los
-    archivos binarios o componentes esenciales del Software por ningún medio
-    ajeno a los Mecanismos de Personalización Autorizados.
-(c) Prohibición de Redistribución: NO distribuirá, redistribuirá,
-    sublicenciará, alquilará, arrendará, venderá ni alojará públicamente en
-    espejos (mirrors) el Software o sus binarios a terceros sin el
-    consentimiento previo y por escrito del Licenciante.
+2.3. Todas las entregas del mismo producto bajo CCCPL 2.0 forman una línea
+con un plazo común entre versiones, ediciones, plataformas y ramas. Continúa
+en ella todo sucesor o sustituto ofrecido como actualización o que conserve
+sustancialmente código y finalidad, pese a cambios de nombre o titular. Una
+biblioteca común no basta. El material nuevo ofrecido exclusivamente bajo
+otras condiciones queda fuera y no retrasa la transición.
 
+3. Periodo activo
 
-3. EVENTO DESENCADENANTE DE CADUCIDAD (ABANDONO E INACTIVIDAD)
+3.1. Hasta la transición el Licenciante le concede, durante la vigencia de
+los derechos de autor y con sujeción a las secciones 3 y 7, un derecho
+mundial, no exclusivo e intransferible a obtener copias autorizadas,
+instalar, almacenar, ejecutar y hacer copias de seguridad del Software sin
+modificar para uso personal o empresarial interno. Su personal y
+contratistas solo actuarán por su cuenta dentro de sus límites con
+obligaciones equivalentes. Usted responde de su cumplimiento.
 
-El Software pasará automáticamente del Período Activo a la Fase de Continuidad
-al producirse cualquiera de los siguientes eventos:
+3.2. El aviso podrá establecer acceso gratuito o de pago, importe o cálculo
+preciso, vencimientos, duración, renovación, territorio, fines, usuarios,
+dispositivos, instalaciones, límites de uso y permisos de alojamiento. Deben
+comunicarse antes del pago y la aceptación. En ausencia de indicaciones rige
+3.1 gratuitamente sin límites adicionales ni renovación automática. Los
+cambios requieren acuerdo y no afectan a las secciones 4–6. Al vencer el
+plazo cese el uso activo. Tras la transición no se devengan nuevas tarifas
+de licencia por la sección 3. Lo devengado sigue siendo exigible conforme a
+la ley.
+Para licencias de pago, indique el precio o su cálculo por separado de las
+tarifas de servicios. CCCPL no exige informes de uso.
 
-(a) Declaración Expresa de Cese: El Licenciante declara, anuncia o marca
-    públicamente el Software como abandonado, descatalogado, obsoleto
-    (deprecated), fin de vida útil (EOL), o archiva (archived) su repositorio
-    público principal o canal oficial de distribución; O
-(b) Inactividad Prolongada: Transcurre un período de doce (12) meses
-    calendario consecutivos durante el cual el Licenciante no publica
-    actualizaciones oficiales, parches de seguridad, correcciones de errores
-    ni nuevas compilaciones binarias, y no realiza ninguna actividad pública
-    verificable de desarrollo o mantenimiento del Software.
+3.3. Puede observar, probar y auditar comportamiento y tráfico en sistemas
+autorizados para sus pruebas, incluido el análisis de caja negra. Puede
+personalizar mediante interfaces documentadas de configuración, scripts,
+complementos y modificaciones. Puede distribuir y vender extensiones
+independientes sin partes del Software respetando los derechos sobre
+herramientas y bibliotecas.
 
+3.4. Salvo permiso expreso aquí, autorización escrita previa o norma
+imperativa, se prohíbe realizar ingeniería inversa, descompilar,
+desensamblar, extraer código protegido, eludir controles de acceso,
+parchear, interceptar funciones, inyectar código o modificar de otra forma
+el Software. Con las mismas excepciones se prohíbe compartir acceso,
+redistribuir, crear réplicas públicas, vender, alquilar, sublicenciar u
+ofrecer las funciones como servicio alojado para terceros. Puede entregar
+resultados ordinarios del uso permitido.
+El punto 8.2 se aplica a todas estas restricciones, incluidas las de
+descompilación para interoperabilidad o corrección de errores y de reventa.
 
-4. FASE DE CONTINUIDAD (ACCESO ABIERTO Y LIBERTAD DE FORK)
+4. Transición automática
 
-Inmediatamente tras el acaecimiento de un Evento Desencadenante de Caducidad:
+4.1. Rige el primer hecho entre el anuncio público inequívoco del
+Licenciante del cese definitivo del soporte (o la fecha de cese anunciada si
+es posterior) y el transcurso de 12 meses naturales consecutivos sin entrega
+conforme a 4.3. Marcar como obsoleto, migrar o archivar no basta por sí
+solo. Un anuncio no revoca derechos retroactivamente ni amplía el plazo por
+inactividad.
 
-4.1. Levantamiento Universal de Restricciones:
-Todas las prohibiciones establecidas en la Sección 2.2 de esta Licencia quedan
-permanente e irrevocablemente anuladas y sin efecto. A cualquier persona o
-entidad que posea u obtenga una copia del Software se le concede una licencia
-perpetua, mundial, gratuita y no exclusiva para:
-(a) Aplicar ingeniería inversa, descompilar, desensamblar y analizar el código
-    binario;
-(b) Modificar, adaptar, corregir errores y crear obras derivadas del Software;
-(c) Distribuir, compartir y redistribuir el binario original, binarios
-    modificados y recursos asociados sin requerir el consentimiento del
-    Licenciante.
+4.2. Se cuenta desde el primer suministro a cualquier destinatario bajo
+CCCPL 2.0 o desde la última entrega válida anterior a la transición si es
+posterior. Vence a la misma hora UTC del día correspondiente 12 meses
+después o el último día del mes si procede. Si solo se acredita la fecha se
+usa 00:00 UTC. Una entrega al vencimiento o después llega tarde.
 
-4.2. Obligación Obligatoria de Liberación del Código Fuente:
-El Licenciante queda contractual y éticamente obligado a poner a disposición
-pública el código fuente completo y legible por humanos del Software (por
-ejemplo, en un repositorio público o archivo de código) bajo una licencia de
-código abierto (como MIT, Apache 2.0 o GPLv3) en un plazo de treinta (30)
-días calendario posteriores al Evento Desencadenante de Caducidad.
+4.3. Solo cuenta una compilación funcional bajo CCCPL 2.0 realmente
+disponible al público, incluso en condiciones ordinarias de pago. Debe
+mejorar sustancialmente funcionalidad, fiabilidad, compatibilidad,
+seguridad, accesibilidad o rendimiento. El Licenciante publicará en el canal
+oficial pruebas verificables y fechadas de disponibilidad, identidad de
+compilación y cambios reales. Rige el momento posterior entre disponibilidad
+y publicación. No cuentan commits, informes, cambios cosméticos,
+renumeración, reempaquetado, compilaciones privadas ni ofertas ficticias.
+Compare la compilación del Licenciante con las oficiales anteriores para el
+mismo uso. No cuentan reediciones ni la mera restitución de funciones
+retiradas deliberadamente para reiniciar el plazo.
 
-4.3. Derecho Subsidiario de Reconstrucción del Código Fuente:
-Si el Licenciante no publica o no puede publicar el código fuente conforme a la
-Sección 4.2, todos los usuarios y desarrolladores gozarán del derecho expreso
-a reconstruir el código fuente a partir de los binarios mediante ingeniería
-inversa, y a publicar, distribuir y licenciar dicho código reconstruido bajo la
-Licencia MIT o cualquier otra licencia de código abierto.
+4.4. No hacen falta solicitud, confirmación, publicación de fuentes ni
+resolución judicial. Cualquiera puede aportar pruebas fiables, incluidos
+archivos independientes. Borrar registros, cambiar de nombre, titular o
+canal o simplemente reanudar el desarrollo no reinicia el plazo ni revierte
+la transición.
 
+4.5. La transición comprende toda la línea. El cese de una sola rama no
+basta. Las entregas posteriores de la línea bajo CCCPL 2.0 entran en la
+sección 5 al entregarse, cada una con su propio plazo de publicación de 30
+días desde la entrega.
 
-5. PROPIEDAD INTELECTUAL
+4.6. La insolvencia, el concurso, el nombramiento de administrador o el
+rechazo del cumplimiento contractual por sí solos no activan la transición,
+reinician el plazo ni extinguen derechos bajo CCCPL. Las secciones 4–6
+siguen aplicándose con sujeción a la normativa concursal imperativa y las
+resoluciones judiciales vinculantes. Se reservan los derechos legales a
+conservar licencias y pedir entrega. La elección corresponde a Usted.
 
-Durante el Período Activo, el Software se licencia, no se vende. El Licenciante
-conserva todos los derechos de propiedad, títulos e intereses de propiedad
-intelectual relativos al Software.
+5. Derechos desde la transición
 
+5.1. Al suministrar cada entrega, el Licenciante concede desde ese momento a
+cada destinatario los derechos de esta sección sobre el Software, incluidos
+binarios, fuentes originales y material del Licenciante en fuentes
+reconstruidas. Se podrán ejercer automáticamente desde la transición sin
+nuevo consentimiento. La misma oferta directa alcanza a todo destinatario
+posterior y surte efecto al recibir la copia si ya hubo transición. Cada
+cual puede elegir la licencia MIT (https://opensource.org/license/mit)
+independientemente de la lista OSI o cualquier versión de licencia aprobada
+por Open Source Initiative (OSI) en la fecha UTC original de transición de
+la línea, incluso para 4.5. Solo valen textos aplicables a las partes reales
+y al Software sin cambios sustanciales. Complete los campos previstos. Los
+cambios posteriores de la lista no afectan a las opciones
+(https://opensource.org/licenses).
 
-6. EXCLUSIÓN DE GARANTÍAS Y LIMITACIÓN DE RESPONSABILIDAD
+5.2. Cada destinatario elige independientemente al ejercer derechos según
+una licencia y puede acogerse por separado a otra alternativa disponible. El
+Licenciante concede los derechos previstos, incluidos los de patente
+aplicables, bajo las condiciones elegidas. Cumpla estas, incluidos avisos,
+atribución, entrega de fuentes y obligaciones de distribución pertinentes.
+Identifique licencia y versión al transmitir copias cuando aquella lo exija.
+No se aplican a esos derechos límites ni pagos de la sección 3 ni
+condiciones adicionales de CCCPL. Cada oferta es irrevocable mientras duren
+los derechos, sin perjuicio de las reglas de terminación de la licencia
+elegida.
 
-EL SOFTWARE SE PROPORCIONA "TAL CUAL" ("AS IS") Y "SEGÚN DISPONIBILIDAD", SIN
-GARANTÍA DE NINGÚN TIPO. EN NINGÚN CASO EL LICENCIANTE SERÁ RESPONSABLE DE
-RECLAMACIONES, DAÑOS, PÉRDIDA DE DATOS O BENEFICIOS DERIVADOS DEL USO DEL
-SOFTWARE.
+5.3. Independientemente, desde la transición el Licenciante permite
+irrevocablemente a todos, mundialmente, sin coste y sin exclusividad durante
+toda la vigencia de los derechos, inspeccionar, realizar ingeniería inversa,
+descompilar, desensamblar, reconstruir, probar, modificar y compilar el
+Software, incluida la adaptación del cliente a servicios compatibles. No hay
+espera. Publicación, distribución y demás usos pueden comenzar de inmediato
+conforme a 5.1–5.2. No se autoriza acceder a sistemas o datos ajenos.
+Desde la transición el Licenciante autoriza también, dentro de sus
+facultades, la adaptación o eliminación local lícita de sus propios
+controles de activación del cliente para estos fines. No se autoriza eludir
+controles de terceros ni distribuir herramientas de elusión.
 
+5.4. La elección del distribuidor no limita la oferta directa del material
+del Licenciante ni cambia la licencia de materiales o añadidos ajenos. Solo
+se puede distribuir la obra combinada cumpliendo todas las condiciones
+aplicables.
 
-7. LEY APLICABLE
+6. Entrega de fuentes
 
-Esta Licencia se regirá e interpretará de acuerdo con las leyes de
-[JURISDICCIÓN / PAÍS], sin efecto a sus principios de conflicto de leyes.
+6.1. Desde cada entrega el Licenciante conservará las fuentes completas y
+sus copias de seguridad. Dentro de los 30 días naturales siguientes a la
+transición debe publicarlas para cada compilación cubierta con la oferta
+íntegra de la sección 5, avisos de derechos de autor y referencia fechada a
+las licencias elegibles, anunciar públicamente la ubicación y mantener
+descargas públicas gratuitas sin registro durante al menos tres años. Si
+falla la ubicación publicará pronto un enlace alternativo. Todo
+Licenciatario, incluso anterior, puede exigir cumplimiento y ejercer los
+recursos legales disponibles.
+
+6.2. Facilite la forma realmente preferida para editar, incluidos recursos
+editables, scripts de compilación e instalación, versiones de dependencias,
+parches, configuraciones de ejemplo, especificaciones de interfaces,
+instrucciones, licencias y avisos necesarios. Un desarrollador competente
+debe poder compilar, instalar, ejecutar y modificar un cliente equivalente u
+otro programa entregado, sujeto a 6.4. No bastan código ofuscado, sustitutos
+vacíos ni meros binarios.
+
+6.3. Retire datos personales, credenciales, claves privadas y secretos
+ajenos al objeto. Proporcione ejemplos seguros, instrucciones de generación
+de claves y sustitutos funcionales. Identifique dependencias externas,
+condiciones y fuentes lícitas. El Licenciante obtendrá permisos suficientes
+o sustitutos lícitos para componentes esenciales no disponibles del programa
+entregado. Nada exige revelar secretos ajenos, acceso no autorizado ni actos
+ilícitos.
+
+6.4. Si hay dependencia de un servicio, la obligación cubre el cliente
+entregado y la documentación de sus protocolos suficiente para implementar
+un servicio compatible, incluyendo autenticación, activación, formatos de
+mensajes, estados y errores. Se excluyen el código de servidor no entregado
+y la obligación de operar, sustituir o asegurar acceso al servicio o
+habilitar uso sin conexión.
+
+6.5. Conserve una copia de seguridad verificada de las fuentes de cada
+compilación y del aviso firmado fuera de los sistemas de producción. Indique
+en el aviso si un custodio independiente tiene copia. Se recomienda el
+depósito voluntario. Si se usa, el Licenciante debe obtener un acuerdo
+escrito que identifique las compilaciones y dé a los destinatarios derecho
+directo a solicitar y recibir las fuentes depositadas en la transición sin
+nuevo consentimiento. Autorice previamente al custodio a verificar el hecho
+y publicar conforme a 6.1, con confidencialidad hasta la transición. Incluya
+contacto y procedimiento de solicitud en el aviso. La falta de depósito o
+entrega no retrasa la sección 5.
+
+7. Incumplimiento
+
+7.1. Ante incumplimiento sustancial de la sección 3 el Licenciante puede
+terminar sus derechos activos mediante aviso escrito que describa el
+incumplimiento y conceda 30 días desde la recepción para subsanar. Solo
+surte efecto si persiste al vencer el plazo. Puede solicitar medidas
+urgentes frente a daños continuados.
+La terminación unilateral solo procede por motivos y procedimientos
+permitidos por la ley aplicable. Si se exige resolución judicial, el aviso
+por sí solo no extingue derechos.
+
+7.2. Al terminar cese el uso y elimine las copias salvo autorización
+independiente o conservación legal obligatoria. Vencimiento o terminación no
+afectan a reclamaciones devengadas, secciones 4–6 ni derechos bajo otras
+licencias. La transición no excusa infracciones previas.
+
+8. Disposiciones generales
+
+8.1. Salvo compromisos expresos y en lo legalmente permitido, el Software se
+ofrece tal cual sin garantías de idoneidad, calidad, titularidad ni ausencia
+de infracción. En esa medida el Licenciante excluye responsabilidad por
+daños indirectos o consecuentes, lucro cesante y pérdida de datos. Se
+exceptúan fraude, dolo, negligencia grave, daños personales y
+responsabilidad irrenunciable.
+
+8.2. La ley y los tribunales competentes se determinan por las reglas
+aplicables sin elegir país ni foro exclusivo. Prevalecen derechos y recursos
+imperativos, incluida la protección del consumidor y derechos irrenunciables
+de copia de seguridad, estudio, corrección de errores, interoperabilidad y
+reventa. Toda cláusula inexigible es separable en la medida legalmente
+posible. No exigir cumplimiento no implica renuncia.
+
+8.3. Esta versión solo rige entregas ofrecidas bajo ella. Una nueva versión
+de licencia, cambios web o condiciones para entregas futuras no modifican
+derechos concedidos ni liberan al Licenciante de sus obligaciones
+existentes.
+
+8.4. La transición y 6.4 no cancelan obligaciones acordadas de servicio o
+soporte. Subsisten los derechos imperativos de conformidad, actualizaciones,
+desistimiento, reembolso y demás recursos. La irrevocabilidad queda sujeta a
+derechos legales irrenunciables de terminación.

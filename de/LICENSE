@@ -1,116 +1,275 @@
-BEDINGTE KONTINUITÄTS-PROPRIETÄRE SOFTWARE-LIZENZ (CCCPL)
-Version 1.0
+CONDITIONAL CONTINUITY CLOSED PROPRIETARY LICENSE (CCCPL)
+Version 2.0 — Deutsche Übersetzung
 
-Copyright (c) 2026 3plz. Alle Rechte vorbehalten.
+Lizenztext © 2026 3plz. Jeder darf diesen Text zur Lizenzierung beliebiger
+Produkte unverändert vervielfältigen und verbreiten sowie eindeutig
+gekennzeichnete Übersetzungen erstellen und verbreiten. Vorbehaltlich
+zwingenden Rechts ist das englische Original maßgeblich. Diese Erlaubnis
+betrifft nur das Dokument. Die Urheberschaft macht 3plz nicht zur
+Vertragspartei.
 
-===============================================================================
-WICHTIGER HINWEIS:
-Diese Software ist proprietär und durch Urheberrechts- und Immaterialgütergesetze
-geschützt. Durch das Herunterladen, Installieren oder Verwenden der Software
-erklären Sie sich mit den Bedingungen dieser Bedingten Kontinuitäts-
-Proprietären Software-Lizenz („Lizenz“) einverstanden.
-===============================================================================
+1. Anwendung
 
-1. DEFINITIONEN
+1.1. Lizenzgeber ist die Person oder Organisation, die eine Ausgabe unter
+CCCPL 2.0 anbietet und diese Rechte einräumen darf. Sie (Lizenznehmer) sind
+die annehmende Person oder die Organisation, für die ein bevollmächtigter
+Vertreter annimmt.
 
-„Lizenzgeber“ bezeichnet 3plz.
-„Software“ bezeichnet das vom Lizenzgeber in binärer oder ausführbarer Form
-bereitgestellte Computerprogramm einschließlich aller zugehörigen Dateien,
-Dokumentationen und Daten.
-„Lizenznehmer“ (oder „Sie“) bezeichnet jede natürliche oder juristische Person,
-die die Software unter dieser Lizenz nutzt.
-„Autorisierte Anpassungsmechanismen“ bezeichnet offizielle Plugin-Schnittstellen,
-Skript-APIs, Konfigurationsdateien und Modding-Tools, die vom Lizenzgeber
-innerhalb oder zusammen mit der Software bereitgestellt werden.
-„Sunset-Auslöseereignis“ bezeichnet das Eintreten einer der in Abschnitt 3
-dieser Lizenz genannten Bedingungen.
-„Aktive Periode“ bezeichnet den Zeitraum vor dem Eintreten eines Sunset-
-Auslöseereignisses.
-„Kontinuitätsphase“ bezeichnet den Zeitraum nach dem Eintreten eines Sunset-
-Auslöseereignisses.
+1.2. Jeder Ausgabe muss der Lizenzgeber diesen Text und einen dauerhaft
+speicherbaren Hinweis beifügen, der Lizenzgeber, Kontakt, Produkt, Build,
+Ausgabedatum, Datum der ersten erfassten Ausgabe, Urheberrechtsvermerke,
+offiziellen öffentlichen Kanal, Veröffentlichungsort des Quellcodes,
+Zugangsbedingungen und Ausnahmen nennt. Nur ausdrücklich vorgesehene
+Optionen sind wählbar. Lücken verzögern weder den Übergang noch mindern sie
+Rechte an einer identifizierbaren, ausdrücklich unter CCCPL 2.0 angebotenen
+Ausgabe.
+Der Lizenzgeber muss den Hinweis unterzeichnen, datieren und den MIT-Text
+mit den einschlägigen Urheberrechtsvermerken beifügen, deutlich als erst ab
+Übergang anwendbar gekennzeichnet.
 
+1.3. Durch das Angebot räumt der Lizenzgeber die folgenden Rechte ein und
+übernimmt die Pflichten. Nach angemessener Gelegenheit, beide Dokumente zu
+lesen und zu speichern, nehmen Sie ausdrücklich oder durch bewusste
+Installation oder Ausführung zu diesen Bedingungen an. Bloßer Empfang genügt
+nicht. Ohne Annahme gelten nur davon unabhängige Rechte, einschließlich
+Abschnitt 5 ab dessen Wirksamkeit.
 
-2. BEDINGUNGEN WÄHREND DER AKTIVEN PERIODE
+2. Umfang und Rechte
 
-Während der Aktiven Periode wird die Software unter folgenden Bedingungen
-lizenziert:
+2.1. Software umfasst die bezeichnete ausführbare Ausgabe samt zugehörigem
+Quellcode, Dokumentation (einschließlich 6.4), Medien und Hilfsdateien im
+Rahmen der Befugnisse des Lizenzgebers. Gesonderte Lizenzen bleiben wirksam.
+Der Lizenzgeber muss solche Komponenten und Bedingungen vor Verbreitung
+benennen, Quellcodepflichten von Anfang an erfüllen und ausreichende Rechte
+von Mitwirkenden einholen. Der Lizenzgeber darf eigenen notwendigen Code
+nicht durch Umetikettierung ausnehmen oder die Abschnitte 4–6 durch
+Sonderbedingungen aushebeln.
 
-2.1. Gestattete Nutzung:
-(a) Sie dürfen die Software in ihrem ursprünglichen Binärformat installieren
-    und ausführen.
-(b) Sie dürfen die Ausführung, das Verhalten und die Netzwerkkommunikation der
-    Software durch dynamische Analysen und Black-Box-Tests untersuchen und
-    überwachen, sofern dies nicht gegen Abschnitt 2.2 verstößt.
-(c) Sie dürfen Konfigurationen anpassen, die Software erweitern oder
-    modifizieren, jedoch ausschließlich über Autorisierte Anpassungsmechanismen.
+2.2. Rechte verbleiben bei ihren Inhabern. Keine stillschweigende Erlaubnis
+zur Markennutzung, Behauptung einer Billigung oder Nutzung personenbezogener
+Daten oder fremder Dienste. Sie behalten die Rechte an eigenen Arbeiten. Vor
+einer Rechteübertragung muss der Lizenzgeber die schriftliche Übernahme
+offener Pflichten durch den Nachfolger sichern. Die Übertragung allein
+entlastet ihn nicht.
 
-2.2. Einschränkungen:
-(a) Verbot von Reverse Engineering: Sie dürfen die Software NICHT
-    dekompilieren, disassemblieren, entschlüsseln, zurückentwickeln (Reverse
-    Engineering) oder versuchen, den Quellcode oder interne Algorithmen
-    abzuleiten.
-(b) Verbot unbefugter Modifikationen: Sie dürfen die Binärdateien der Software
-    NICHT patchen, Code injizieren (Hooking/Injection) oder modifizieren, es
-    sei denn über Autorisierte Anpassungsmechanismen.
-(c) Verbot der Weiterverbreitung: Sie dürfen die Software oder deren
-    Binärdateien NICHT ohne vorherige schriftliche Zustimmung des Lizenzgebers
-    an Dritte weitergeben, weiterverbreiten, unterlizenzieren, vermieten oder
-    öffentlich spiegeln.
+2.3. Alle Ausgaben desselben Produkts unter CCCPL 2.0 bilden über Versionen,
+Editionen, Plattformen und Zweige hinweg eine Produktlinie mit gemeinsamer
+Frist. Fortsetzungen oder Ersatzprodukte, die als Upgrade angeboten werden
+oder im Wesentlichen Code und Zweck beibehalten, gehören trotz Umbenennung
+oder Übertragung dazu. Eine gemeinsame Bibliothek allein genügt nicht. Neues
+Material ausschließlich unter anderen Bedingungen ist ausgenommen und
+verzögert den Übergang nicht.
 
+3. Aktive Phase
 
-3. SUNSET-AUSLÖSEEREIGNIS (EINSTELLUNG UND INAKTIVITÄT)
+3.1. Bis zum Übergang erhalten Sie für die Schutzdauer nach Maßgabe der
+Abschnitte 3 und 7 das weltweite, einfache, nicht übertragbare Recht,
+autorisierte Kopien zu beziehen und die unveränderte Software privat oder
+betriebsintern zu installieren, zu speichern, auszuführen und zu sichern.
+Personal und Auftragnehmer dürfen nur für Sie unter gleichwertigen Pflichten
+innerhalb Ihrer Grenzen handeln. Sie haften für deren Einhaltung.
 
-Die Software geht automatisch von der Aktiven Periode in die Kontinuitätsphase
-über, sobald eines der folgenden Ereignisse eintritt:
+3.2. Der Hinweis darf kostenlosen oder entgeltlichen Zugang, Preis oder
+eindeutige Berechnung, Fälligkeit, Laufzeit, Verlängerung, Gebiet, Zwecke,
+Nutzer, Geräte, Installationen, Nutzungsgrenzen und Hostingrechte festlegen.
+Bedingungen sind vor Zahlung und Annahme offenzulegen. Ohne Angaben gilt 3.1
+kostenlos ohne weitere Grenzen oder automatische Verlängerung. Änderungen
+erfordern Zustimmung und berühren Abschnitte 4–6 nicht. Nach Ablauf endet
+die aktive Nutzung. Ab Übergang entstehen keine neuen Lizenzgebühren nach
+Abschnitt 3. Aufgelaufene Beträge bleiben nach geltendem Recht zahlbar.
+Bei entgeltlichen Lizenzen sind Lizenzentgelt oder Berechnung getrennt von
+Dienstgebühren anzugeben. Die CCCPL verlangt keine Nutzungsberichte.
 
-(a) Ausdrückliche Einstellungserklärung: Der Lizenzgeber erklärt oder markiert
-    die Software öffentlich als eingestellt, veraltet (deprecated), End-of-Life
-    (EOL) oder archiviert das offizielle Repository/den Distributionskanal; ODER
-(b) Längere Inaktivität: Ein Zeitraum von zwölf (12) aufeinanderfolgenden
-    Kalendermonaten vergeht, in dem der Lizenzgeber keine offiziellen Updates,
-    Sicherheitspatches oder neuen Binärversionen veröffentlicht und keine
-    nachweisbare öffentliche Pflege der Software betreibt.
+3.3. Auf Systemen mit Testbefugnis dürfen Sie Verhalten und Datenverkehr
+beobachten, testen und prüfen, auch mittels Blackbox-Analyse. Anpassungen
+über dokumentierte Konfigurations-, Skript-, Plugin- und Mod-Schnittstellen
+sind erlaubt. Eigenständige Erweiterungen ohne Bestandteile der Software
+dürfen Sie unter Beachtung gesonderter Rechte an Werkzeugen und Bibliotheken
+verbreiten und verkaufen.
 
+3.4. Außer bei ausdrücklicher Erlaubnis hier, vorheriger schriftlicher
+Genehmigung oder zwingendem Recht sind Rückentwicklung, Dekompilierung,
+Disassemblierung, Extraktion geschützten Codes, Umgehung von
+Zugriffskontrollen, Patches, Funktionsumleitung, Codeeinschleusung und
+sonstige Änderungen verboten. Ebenso untersagt sind Zugangsteilung,
+Weitergabe, Spiegelung, Verkauf, Vermietung, Unterlizenzierung und
+Bereitstellung der Funktionen als gehosteter Dienst für Dritte. Übliche
+Ergebnisse erlaubter Nutzung dürfen weitergegeben werden.
+Für alle diese Beschränkungen, auch für Dekompilierung zur Interoperabilität
+oder Fehlerkorrektur und für Weiterverkauf, gilt 8.2.
 
-4. KONTINUITÄTSPHASE (OFFENER ZUGANG & FORK-FREIHEIT)
+4. Automatischer Übergang
 
-Unmittelbar mit dem Eintreten eines Sunset-Auslöseereignisses:
+4.1. Maßgeblich ist das frühere Ereignis — die eindeutige öffentliche
+Ankündigung endgültiger Supporteinstellung durch den Lizenzgeber (oder der
+spätere angekündigte Endtermin) oder der Ablauf von 12 aufeinanderfolgenden
+Kalendermonaten ohne Ausgabe gemäß 4.3. Veraltungsvermerk, Umzug oder
+Archivierung allein genügen nicht. Ankündigungen entziehen keine Rechte
+rückwirkend und verlängern die Inaktivitätsfrist nicht.
 
-4.1. Universelle Aufhebung der Beschränkungen:
-Alle Verbote gemäß Abschnitt 2.2 dieser Lizenz treten dauerhaft und
-unwiderruflich außer Kraft. Jeder Person oder Organisation wird eine unbefristete,
-weltweite, gebührenfreie und nicht-exklusive Lizenz gewährt für:
-(a) Reverse Engineering, Dekompilierung, Disassemblierung und Binäranalyse;
-(b) Modifikation, Fehlerbehebung und Erstellung abgeleiteter Werke;
-(c) Freie Weitergabe und Verbreitung der originalen sowie modifizierten
-    Binärdateien ohne Zustimmung des Lizenzgebers.
+4.2. Die Frist beginnt mit der ersten Abgabe an einen Empfänger unter CCCPL
+2.0 oder der späteren letzten qualifizierten Ausgabe vor Übergang. Sie endet
+zur gleichen UTC-Uhrzeit am entsprechenden Tag 12 Monate später,
+nötigenfalls am Monatsletzten. Ist nur das Datum belegbar, gilt 00:00 UTC.
+Eine Ausgabe bei oder nach Fristablauf kommt zu spät.
 
-4.2. Verpflichtung zur Quellcode-Veröffentlichung:
-Der Lizenzgeber ist vertraglich und ethisch verpflichtet, den vollständigen,
-vom Menschen lesbaren Quellcode der Software innerhalb von dreißig (30)
-Kalendertagen nach dem Auslöseereignis unter einer Open-Source-Lizenz (wie MIT,
-Apache 2.0 oder GPLv3) öffentlich zugänglich zu machen.
+4.3. Nur ein funktionsfähiger, tatsächlich öffentlich verfügbarer Build
+unter CCCPL 2.0 zählt, auch zu üblichen entgeltlichen Bedingungen. Er muss
+Funktionalität, Zuverlässigkeit, Kompatibilität, Sicherheit,
+Barrierefreiheit oder Leistung wesentlich verbessern. Der Lizenzgeber muss
+im offiziellen Kanal datierte, überprüfbare Nachweise zu Verfügbarkeit,
+Build-Kennung und tatsächlichen Änderungen veröffentlichen. Es zählt der
+spätere Zeitpunkt von Verfügbarkeit und Veröffentlichung. Commits, Berichte,
+kosmetische Änderungen, Versionsnummernwechsel, Neuverpackung, private
+Builds und Scheinangebote zählen nicht. Maßstab sind frühere offizielle
+Builds desselben Zwecks. Neuauflagen oder das bloße Wiederherstellen einer
+zur Fristverlängerung gezielt entfernten Funktion des Lizenzgebers zählen
+nicht.
 
-4.3. Auffangrecht zur Quellcode-Rekonstruktion:
-Kommt der Lizenzgeber Abschnitt 4.2 nicht nach, haben alle Nutzer und
-Entwickler das ausdrückliche Recht, den Quellcode durch Reverse Engineering aus
-den Binärdateien zu rekonstruieren und unter der MIT-Lizenz oder einer anderen
-Open-Source-Lizenz zu veröffentlichen.
+4.4. Weder Aufforderung, Bestätigung, Quellcodeveröffentlichung noch
+Gerichtsbeschluss sind nötig. Jeder darf verlässliche Belege einschließlich
+unabhängiger Archive verwenden. Löschen von Aufzeichnungen, Umbenennung,
+Rechteübertragung, Kanalwechsel oder bloße Wiederaufnahme der Entwicklung
+setzen die Frist nicht zurück und machen den Übergang nicht rückgängig.
 
+4.5. Der Übergang betrifft die gesamte Linie. Das Ende eines Zweiges allein
+reicht nicht. Für spätere Ausgaben dieser Linie unter CCCPL 2.0 gilt
+Abschnitt 5 sofort bei Ausgabe mit jeweils eigener Lieferfrist von 30 Tagen
+ab Ausgabe.
 
-5. GEISTIGES EIGENTUM
+4.6. Zahlungsunfähigkeit, Insolvenzverfahren, Verwalterbestellung oder
+Ablehnung der Vertragserfüllung allein lösen weder den Übergang aus noch
+setzen sie die Frist zurück oder beenden Rechte nach CCCPL. Abschnitte 4–6
+gelten vorbehaltlich zwingenden Insolvenzrechts und bindender gerichtlicher
+Entscheidungen weiter. Gesetzliche Rechte auf Lizenzerhalt und Herausgabe
+bleiben vorbehalten. Sie treffen die Wahl selbst.
 
-Während der Aktiven Periode wird die Software lizenziert, nicht verkauft. Der
-Lizenzgeber behält alle Rechte am geistigen Eigentum der Software.
+5. Rechte beim Übergang
 
+5.1. Bei Auslieferung jeder Ausgabe räumt der Lizenzgeber jedem Empfänger
+hiermit die Rechte dieses Abschnitts an der Software einschließlich
+Binärdateien, ursprünglichen Quellcodes und seiner Bestandteile in
+rekonstruiertem Code ein. Sie sind ab Übergang automatisch ohne erneute
+Zustimmung ausübbar. Das gleiche Angebot gilt unmittelbar für alle späteren
+Empfänger, bei bereits erfolgtem Übergang ab Empfang. Jeder kann unabhängig
+von der OSI-Liste die MIT-Lizenz (https://opensource.org/license/mit) oder
+jede am ursprünglichen UTC-Übergangsdatum der Linie von der Open Source
+Initiative (OSI) anerkannte Lizenzversion wählen, auch bei 4.5. Nur ohne
+inhaltliche Änderungen auf die tatsächlichen Parteien und die Software
+anwendbare Texte kommen infrage. Vorgesehene Felder sind auszufüllen.
+Spätere Listenänderungen bleiben unbeachtlich
+(https://opensource.org/licenses).
 
-6. GEWÄHRLEISTUNGSAUSSCHLUSS UND HAFTUNGSBESCHRÄNKUNG
+5.2. Jeder Empfänger wählt selbst durch Ausübung der jeweiligen Rechte und
+kann gesondert eine andere verfügbare Alternative nutzen. Der Lizenzgeber
+gewährt die vorgesehenen Rechte samt etwaigen Patentrechten unter den
+gewählten Bedingungen. Beachten Sie diese einschließlich einschlägiger
+Hinweis-, Namensnennungs-, Quellcode- und Weitergabepflichten. Nennen Sie
+bei Weitergabe Lizenz und Version, soweit dort gefordert. Beschränkungen und
+Gebühren aus Abschnitt 3 oder weitere CCCPL-Auflagen gelten dafür nicht.
+Jedes Angebot ist für die Schutzdauer unwiderruflich, vorbehaltlich der
+Beendigungsregeln der gewählten Lizenz.
 
-DIE SOFTWARE WIRD „WIE BESEHEN“ („AS IS“) OHNE JEGLICHE GEWÄHRLEISTUNG
-BEREITGESTELLT. DER LIZENZGEBER HAFTET IN KEINEM FALL FÜR SCHÄDEN ODER
-DATENVERLUSTE.
+5.3. Unabhängig davon erlaubt der Lizenzgeber ab Übergang allen weltweit
+unwiderruflich, unentgeltlich und nicht ausschließlich für die gesamte
+Schutzdauer die Untersuchung, Rückentwicklung, Dekompilierung,
+Disassemblierung, Rekonstruktion, Erprobung, Änderung und Kompilierung
+einschließlich Anpassung des Clients an kompatible Dienste. Keine Wartezeit.
+Veröffentlichung, Verbreitung und andere Nutzungen sind sofort gemäß 5.1–5.2
+möglich. Kein Zugriff auf fremde Systeme oder Daten wird erlaubt.
+Ab Übergang gestattet der Lizenzgeber im Rahmen seiner Befugnisse zu diesen
+Zwecken auch die rechtmäßige lokale Anpassung oder Entfernung seiner eigenen
+Aktivierungsprüfungen im Client. Keine Erlaubnis zur Umgehung fremder
+Schutzmaßnahmen oder Verbreitung von Umgehungswerkzeugen.
 
+5.4. Die Wahl eines Weitergebenden beschränkt das direkte Angebot für
+Material des Lizenzgebers nicht. Fremdmaterial und Ergänzungen anderer
+erhalten dadurch keine neue Lizenz. Kombinierte Werke dürfen nur unter
+Einhaltung aller anwendbaren Bedingungen verbreitet werden.
 
-7. ANWENDBARES RECHT
+6. Quellcodebereitstellung
 
-Diese Lizenz unterliegt den Gesetzen von [GERICHTSSTAND / LAND].
+6.1. Ab jeder Ausgabe muss der Lizenzgeber den vollständigen Quellcode
+aufbewahren und sichern. Binnen 30 Kalendertagen nach Übergang muss er ihn
+für jeden erfassten Build mit vollständigem Angebot nach Abschnitt 5,
+Urheberrechtsvermerken und datiertem Verweis auf die wählbaren Lizenzen
+veröffentlichen, den Ort bekanntgeben und mindestens drei Jahre kostenlosen
+öffentlichen Download ohne Anmeldung gewährleisten. Bei Ausfall ist umgehend
+ein Ersatzlink zu veröffentlichen. Auch ehemalige Lizenznehmer können
+Erfüllung verlangen und gesetzliche Rechtsbehelfe nutzen.
+
+6.2. Liefern Sie die tatsächlich bevorzugte Bearbeitungsform samt
+bearbeitbaren Medien, Build- und Installationsskripten,
+Abhängigkeitsversionen, Patches, Beispielkonfigurationen,
+Schnittstellenbeschreibungen, Anleitungen, nötigen Lizenztexten und
+Hinweisen. Fachkundige müssen vorbehaltlich 6.4 einen gleichwertigen Client
+oder ein anderes geliefertes Programm erstellen, installieren, ausführen und
+ändern können. Verschleierter Code, Platzhalter oder Binärdateien allein
+genügen nicht.
+
+6.3. Entfernen Sie personenbezogene Daten, Zugangsdaten, private Schlüssel
+und sachfremde Geheimnisse. Liefern Sie sichere Beispiele, Anleitungen zur
+Schlüsselerzeugung und funktionalen Ersatz. Nennen Sie externe
+Abhängigkeiten, Bedingungen und rechtmäßige Bezugsquellen. Für unverfügbare
+notwendige Komponenten des gelieferten Programms muss der Lizenzgeber
+ausreichende Rechte oder rechtmäßigen Ersatz beschaffen. Keine Pflicht zur
+Offenlegung fremder Geheimnisse, zu unbefugtem Zugriff oder Rechtsverstößen.
+
+6.4. Bei Dienstabhängigkeit umfasst die Pflicht den gelieferten Client und
+eine für einen kompatiblen Dienst ausreichende Protokolldokumentation
+einschließlich Authentifizierung, Aktivierung, Nachrichtenformaten,
+Zuständen und Fehlern. Ausgenommen sind nicht gelieferter Servercode sowie
+Betrieb, Ersatz, Zugangssicherung oder Ermöglichung von Offlinebetrieb.
+
+6.5. Bewahren Sie eine geprüfte Sicherung der Quellen jedes Builds und des
+unterzeichneten Hinweises getrennt von Produktivsystemen auf. Geben Sie im
+Hinweis an, ob ein unabhängiger Verwahrer eine Kopie hat. Die Hinterlegung
+ist empfohlen und freiwillig. Bei Hinterlegung muss der Lizenzgeber
+schriftlich die Builds bezeichnen und den Empfängern ein direktes Recht
+sichern, bei Übergang ohne erneute Zustimmung die hinterlegten Quellen
+anzufordern und zu erhalten. Der Verwahrer ist vorab zur Prüfung des
+Ereignisses und Veröffentlichung nach 6.1 zu ermächtigen und vorher zur
+Vertraulichkeit zu verpflichten. Kontakt und Anfrageverfahren gehören in den
+Hinweis. Fehlende Hinterlegung oder Lieferung verzögert Abschnitt 5 nicht.
+
+7. Verstöße
+
+7.1. Bei wesentlichem Verstoß gegen Abschnitt 3 darf der Lizenzgeber Ihre
+aktiven Rechte durch schriftliche Mitteilung mit Beschreibung und
+Abhilfefrist von 30 Tagen ab Zugang beenden. Die Beendigung wirkt nur bei
+ausbleibender Abhilfe bis Fristende. Eilrechtsschutz gegen fortdauernden
+Schaden bleibt möglich.
+Einseitige Beendigung ist nur aus gesetzlich zulässigen Gründen und nach
+zulässigem Verfahren möglich. Ist eine gerichtliche Entscheidung
+erforderlich, beendet die Mitteilung allein keine Rechte.
+
+7.2. Bei Beendigung stellen Sie die Nutzung ein und löschen Kopien, außer
+bei eigenständiger Berechtigung oder gesetzlicher Aufbewahrungspflicht.
+Ablauf oder Beendigung berühren weder entstandene Ansprüche noch Abschnitte
+4–6 oder andere Lizenzen. Der Übergang entschuldigt frühere Verstöße nicht.
+
+8. Allgemeines
+
+8.1. Vorbehaltlich ausdrücklicher Zusagen wird die Software soweit zulässig
+im Istzustand ohne Gewähr für Eignung, Qualität, Rechtsinhaberschaft oder
+Freiheit von Rechtsverletzungen bereitgestellt. In diesem Umfang ist die
+Haftung für mittelbare und Folgeschäden, entgangenen Gewinn und Datenverlust
+ausgeschlossen. Ausgenommen bleiben Arglist, Vorsatz, grobe Fahrlässigkeit,
+Personenschäden und zwingende Haftung.
+
+8.2. Anwendbares Recht und Gerichte ergeben sich aus den sonst geltenden
+Regeln ohne Länderwahl oder ausschließlichen Gerichtsstand. Zwingende Rechte
+und Rechtsbehelfe einschließlich Verbraucherschutz und unabdingbarer Rechte
+auf Sicherung, Untersuchung, Fehlerkorrektur, Interoperabilität und
+Weiterverkauf gehen vor. Unwirksame Bestimmungen sind soweit zulässig
+abtrennbar. Nichtdurchsetzung bedeutet keinen Verzicht.
+
+8.3. Diese Fassung gilt nur für darunter angebotene Ausgaben. Neue
+Lizenzfassungen, Webseitenänderungen oder Bedingungen künftiger Ausgaben
+ändern bestehende Rechte und Pflichten des Lizenzgebers nicht.
+
+8.4. Der Übergang und 6.4 heben vereinbarte Dienst- und Supportpflichten
+nicht auf. Zwingende Rechte auf Vertragsmäßigkeit, Aktualisierungen,
+Widerruf, Erstattung und sonstige Rechtsbehelfe bleiben bestehen. Die
+Unwiderruflichkeit steht unter dem Vorbehalt unabdingbarer gesetzlicher
+Beendigungsrechte.
